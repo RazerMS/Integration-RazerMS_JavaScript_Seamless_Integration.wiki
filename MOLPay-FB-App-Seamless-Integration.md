@@ -3,9 +3,9 @@ MOLPay FB App Seamless Integration
 
 Important
 --------------------
-```
+``
 Please do not geneate your vcode in JS as this will disclose the merchant verify key.
-```
+``
 
 Please refer our example file [FB-App-Seamless](https://github.com/MOLPay/Seamless_Integration/tree/master/FB%20App%20Seamless%20%28example%29)
 
