@@ -118,6 +118,7 @@ No | Code | Description| Type
 8. | pbb  | PublicBank (PBB Online) | Online Banking
 9. | rhb  | RHB Bank(RHB Now) | Online Banking
 10. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
+11. | credit | Credit Card/ Debit Card | Credit Card
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
