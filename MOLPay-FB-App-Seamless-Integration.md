@@ -7,7 +7,7 @@ Important
 Please do not geneate your vcode in JS as this will disclose the merchant verify key.
 ```
 
-Please refer our example file (index.php and molpay_facebook_seamless.js)
+Please refer our example file [FB-App-Seamless-master.zip](https://github.com/MOLPay/Seamless_Integration/releases/tag/v1.0.0)
 
 1. Change your App-ID in line 7: `appId: '{Your FB AppID}'`
 
