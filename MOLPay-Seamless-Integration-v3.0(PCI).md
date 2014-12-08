@@ -26,7 +26,7 @@ Include below javascript library in your web.
 Example
 ---------
 
-![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
+![alt text](https://raw.githubusercontent.com/MOLPay/Seamless_Integration/master/PCI%20Seamless.jpg "Example Button")
 ```html
 <!-- Button trigger MOLPay Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="credit" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Credit Card</button>
