@@ -42,7 +42,7 @@ The MOLPay seamless plugin process your button, via data attributes or JavaScrip
 Activate a MOLPay seamless without writing JavaScript. Set <code>data-toggle="molpayseamless"</code> on a controller element, like a button, along with a <code>data-mpsamount="1.01"</code> to set value.
 
 ```html
-<button type="button" data-toggle="molpayseamless">Pay by Maybank2u</button> 
+<button type="button" data-toggle="molpayseamless">Pay by Credit Card</button> 
 ```
 
 <h3>Via JavaScript</h3>
