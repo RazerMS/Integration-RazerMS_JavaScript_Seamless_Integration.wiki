@@ -20,7 +20,7 @@ Include below javascript library in your web.
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.0/js/MOLPay_seamless.deco.js"></script> 
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.0/js/MOLPay_seamless.pci.deco.js"></script> 
 ```
 
 Example
@@ -71,6 +71,11 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 
 Name | Data Type (size) | M/O | Description
 --- | --- | --- | --- | ---
+mpscardnumber | 16 Digits | *M* | Credit card number. E.g.: 5111111111111111
+mpsccmonth | 2 Digits | *M* | Credit card expired date for month. E.g.: 02
+mpsyear |  4 Digits | *M* | Credit card expired date for year. E.g.: 2014
+mpscvv | 3 Digits | *M* | Card verification value (CVV) printed at the back of credit card. E.g.: 111
+mpsbankname |  	String, 128 chars | *M* |  Bank issuer card name
 mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
 mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
 mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
