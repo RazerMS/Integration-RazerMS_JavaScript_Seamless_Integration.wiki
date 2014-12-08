@@ -1,6 +1,6 @@
 Seamless Integration
 =======================================
-Latest update 2014/12/02
+Latest update 2014/12/08
 
 -New supporting channel (credit card).
 
@@ -13,7 +13,7 @@ Please do not geneate your vcode in JS as this will disclose the merchant verify
 Getting started
 ---------------
 
-**Register your domain by email to our support : support@molpay.com**
+**Send an email to our support to 'Enable' this feature and 'Register' your domain : support@molpay.com**
 
 Include below javascript library in your web.
 
