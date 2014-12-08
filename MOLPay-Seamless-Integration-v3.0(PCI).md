@@ -29,7 +29,7 @@ Example
 ![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
 ```html
 <!-- Button trigger MOLPay Seamless -->
-<button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
+<button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="credit" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Credit Card</button>
 ```
 
 Usage
@@ -53,7 +53,7 @@ Call a MOLPay seamless with id <code>myPay</code> with a single line of JavaScri
 $( document ).ready(function() {
      var options = { 
                     mpsmerchantid:"molpaymerchant",
-                    mpschannel:"maybank2u", 
+                    mpschannel:"credit", 
                     mpsamount:"1.20", 
                     mpsorderid:"TEST728638391", 
                     mpsbill_name:"MOLPay Technical", 
@@ -77,7 +77,7 @@ mpsyear |  4 Digits | *M* | Credit card expired date for year. E.g.: 2014
 mpscvv | 3 Digits | *M* | Card verification value (CVV) printed at the back of credit card. E.g.: 111
 mpsbankname |  	String, 128 chars | *M* |  Bank issuer card name
 mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
-mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
+mpschannel |	an{3..32} |	*M* | credit
 mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
 mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant.
 mpsbill_name |	a{1..128} |	*M* |	Buyer name.
@@ -108,22 +108,6 @@ No | Code | Description
 1. | M | Mandatory field.
 2. | O | Optional field, value can be empty.
 3. | C | Conditional
-
-Appendix C: Channel details (mpschannel)
---------------------------------
-No | Code | Description| Type
-----|------|-----|--------
-1. | affinonline | Affin Bank(Affin Online) | Online Banking
-2. | amb  | Am Bank (Am Online) | Online Banking
-3. | bankislam | Bank Islam | Online Banking
-4. | cimbclicks | CIMB Bank(CIMB Clicks) | Online Banking
-5. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
-6. | hlb  | Hong Leong Bank(HLB Connect) | Online Banking
-7. | maybank2u | Maybank(Maybank2u) | Online Banking
-8. | pbb  | PublicBank (PBB Online) | Online Banking
-9. | rhb  | RHB Bank(RHB Now) | Online Banking
-10. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-11. | credit | Credit Card/ Debit Card | Credit Card
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
