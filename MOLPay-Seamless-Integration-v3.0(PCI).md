@@ -85,7 +85,7 @@ mpsbill_email |	ans{1..128} |	*M* |	Buyer email.
 mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number.
 mpsbill_desc |	an{1..200} |	*M* |	Bill / Description provided by merchant / buyer.
 mpscountry |	a{2} |	*O* |	Buyer country.
-mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string provided by merchant.
+mpsvcode |	an{32} |*C* | This is the data integrity protection hash string vcode = md5( mpsamount & mpsmerchantid & mpsorderid & verify_key & mpscardnumber & mpsccmonth & mpsyear & mpscvv )
 mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
 mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default
 mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.
