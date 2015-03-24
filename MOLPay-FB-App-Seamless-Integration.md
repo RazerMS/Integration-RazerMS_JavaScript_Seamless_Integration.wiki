@@ -30,7 +30,7 @@ Include below javascript library in your web.
 Example
 ---------
 
-<a href="https://apps.facebook.com/molpayapp/" target="_blank">For Example Click Here!</a>
+<a href="https://apps.facebook.com/molpayapp/" target="_blank">Click to see FB payment</a>
 ```html
 <!-- Button trigger MOLPay Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
