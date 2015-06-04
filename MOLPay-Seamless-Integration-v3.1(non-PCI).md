@@ -23,7 +23,7 @@ Include below javascript library in your web.
  <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.0/js/MOLPay_seamless.deco.js"></script> 
 ```
 
-Example
+Example 1
 ---------
 
 ![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
@@ -31,6 +31,9 @@ Example
 <!-- Button trigger MOLPay Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
 ```
+Example 2
+---------
+
 
 Usage
 -----
