@@ -2,7 +2,7 @@ Seamless Integration
 =======================================
 Latest update 2015/07/09
 
-- New supporting channel (``ATMVA, dragonpay, paysbuy, Point-BCard``).
+- New supporting channel (``Multi Currency Credit Card, ATMVA, dragonpay, paysbuy, Point-BCard``).
 
 Important
 --------------------
@@ -20,7 +20,7 @@ Include below javascript library in your web.
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.1/js/MOLPay_seamless.deco.js"></script> 
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.2/js/MOLPay_seamless.deco.js"></script> 
 ```
 
 Example 1
@@ -128,6 +128,7 @@ No | Code | Description| Type
 14. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
 15. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
 16. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
+17. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
