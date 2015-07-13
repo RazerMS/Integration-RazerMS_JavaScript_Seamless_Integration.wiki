@@ -124,7 +124,7 @@ No | Code | Description| Type
 10. | molwallet | MOLWallet | Wallet
 11. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
 12. | credit | Credit Card/ Debit Card | Credit Card
-13. | Cash-PermataBank | ATM Transfer via Permata Bank | Physical Payment
+13. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
 14. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
 15. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
 16. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
