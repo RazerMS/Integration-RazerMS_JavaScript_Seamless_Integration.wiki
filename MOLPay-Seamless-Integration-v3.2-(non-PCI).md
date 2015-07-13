@@ -32,7 +32,7 @@ Example 1
 ```
 Example 2
 ---------
-![Seamless Demo Picture](http://www.molpay.com/seamless-demo/images/Seamless-Demo.png)
+![Seamless Demo Picture](http://www.molpay.com/seamless-demo/images/Seamless-Demo-v3.2.png)
 
 View our [demo](http://www.molpay.com/seamless-demo/index.html) or [download](http://www.molpay.com/seamless-demo/download/seamless-demo.zip).
 
