@@ -1,6 +1,10 @@
 Seamless Integration
 =======================================
-Latest update 2015/07/09
+Latest update 2015/07/29
+
+- New supporting channel (``NGANLUONG``).
+
+Update on 2015/07/09
 
 - New supporting channel (``Multi Currency Credit Card, ATMVA, dragonpay, paysbuy, Point-BCard``).
 
@@ -129,6 +133,7 @@ No | Code | Description| Type
 15. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
 16. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
 17. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
+18. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
