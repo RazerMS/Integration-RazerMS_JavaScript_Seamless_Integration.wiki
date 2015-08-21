@@ -6,7 +6,7 @@ Latest update 2015/08/21
 - Changing overlay plugin from loadmask to blockUI.
 - New supporting channel (``crossborder``).
 
-Latest update 2015/07/29
+Update 2015/07/29
 
 - New supporting channel (``NGANLUONG``).
 
