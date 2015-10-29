@@ -1,6 +1,6 @@
 Seamless Integration
 =======================================
-Latest update 2015/07/29
+Latest update 2015/10/29
 
 - New supporting channel (``paypal``).
 
