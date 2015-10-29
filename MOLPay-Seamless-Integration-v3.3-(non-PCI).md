@@ -1,6 +1,10 @@
 Seamless Integration
 =======================================
-Latest update 2015/08/21
+Latest update 2015/07/29
+
+- New supporting channel (``paypal``).
+
+Update 2015/08/21
 
 - Fix popup blocker issue for channel CIMB-Clicks.
 - Changing overlay plugin from loadmask to blockUI.
