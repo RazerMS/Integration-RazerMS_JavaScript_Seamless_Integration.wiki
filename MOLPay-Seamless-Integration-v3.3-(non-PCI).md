@@ -141,6 +141,7 @@ No | Code | Description| Type
 17. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
 18. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
 19. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
+20. | paypal| PayPal | Credit Card
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
