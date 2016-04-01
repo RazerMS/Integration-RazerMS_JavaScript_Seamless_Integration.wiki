@@ -2,7 +2,7 @@ Seamless Integration
 =======================================
 Latest update 2016/04/01
 
-- Add new Payment Channel UPOP
+- Add new Payment Channel: China Union Pay
 - Add new credit card payment with VisaCheckout
 
 
