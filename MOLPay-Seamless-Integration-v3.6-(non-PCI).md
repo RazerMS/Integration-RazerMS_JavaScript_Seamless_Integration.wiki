@@ -127,24 +127,31 @@ No | Code | Description| Type
 2. | amb  | Am Bank (Am Online) | Online Banking
 3. | bankislam | Bank Islam | Online Banking
 4. | cimbclicks | CIMB Bank(CIMB Clicks) | Online Banking
-5. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
-6. | hlb  | Hong Leong Bank(HLB Connect) | Online Banking
-7. | maybank2u | Maybank(Maybank2u) | Online Banking
-8. | pbb  | PublicBank (PBB Online) | Online Banking
-9. | rhb  | RHB Bank(RHB Now) | Online Banking
-10. | molwallet | MOLWallet | Wallet
-11. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-12. | credit | Credit Card/ Debit Card | Credit Card
-13. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
-14. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
-15. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
-16. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
-17. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
-18. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
-19. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
-20. | paypal | PayPal | Credit Card
-21. | enetsD | eNETS | Online Banking
-22. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
+5. | hlb  | Hong Leong Bank(HLB Connect) | Online Banking
+6. | maybank2u | Maybank(Maybank2u) | Online Banking
+7. | pbb  | PublicBank (PBB Online) | Online Banking
+8. | rhb  | RHB Bank(RHB Now) | Online Banking
+9. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
+10. | fpx_amb  | FPX Am Bank (Am Online) | Online Banking
+11. | fpx_bimb | FPX Bank Islam | Online Banking
+12. | fpx_cimbclicks | FPX CIMB Bank(CIMB Clicks) | Online Banking
+13. | fpx_hlb  | FPX Hong Leong Bank(HLB Connect) | Online Banking
+14. | fpx_mb2u | FPX Maybank(Maybank2u) | Online Banking
+15. | fpx_pbb  | FPX PublicBank (PBB Online) | Online Banking
+16. | fpx_rhb  | FPX RHB Bank(RHB Now) | Online Banking
+17. | molwallet | MOLWallet | Wallet
+18. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
+19. | credit | Credit Card/ Debit Card | Credit Card
+20. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
+21. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
+22. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
+23. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
+24. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
+25. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
+26. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
+27. | paypal | PayPal | Credit Card
+28. | enetsD | eNETS | Online Banking
+29. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
