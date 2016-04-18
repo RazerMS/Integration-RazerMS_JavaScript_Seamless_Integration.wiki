@@ -1,9 +1,13 @@
 Seamless Integration
 =======================================
-Latest update 2016/04/01
+Latest update: 2016/04/14
+
+- Add new Payment Channel: Alipay
+
+Updated 2016/04/01
 
 - Add new Payment Channel: China Union Pay
-- Add new credit card payment with VisaCheckout
+- Add VisaCheckout in Credit Card Payment form
 
 
 Important
@@ -152,6 +156,7 @@ No | Code | Description| Type
 27. | paypal | PayPal | Credit Card
 28. | enetsD | eNETS | Online Banking
 29. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
+30. | alipay | Alipay.com  | Third-party Online Payment Platform
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
