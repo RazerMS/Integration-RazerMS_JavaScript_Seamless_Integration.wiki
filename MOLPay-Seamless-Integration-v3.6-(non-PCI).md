@@ -163,6 +163,7 @@ No | Code | Description| Type
 29. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
 30. | alipay | Alipay.com  | Third-party Online Payment Platform
 31. | polipayment| POLi Payment | Indirect Internet Banking
+32. | cash-epay| e-pay| Physical Payment
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
