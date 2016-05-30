@@ -164,6 +164,7 @@ No | Code | Description| Type
 30. | alipay | Alipay.com  | Third-party Online Payment Platform
 31. | polipayment| POLi Payment | Indirect Internet Banking
 32. | cash-epay| e-pay| Physical Payment
+33. | WEBCASH | WEBCASH | WEBCASH
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
