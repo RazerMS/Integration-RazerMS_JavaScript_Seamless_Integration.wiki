@@ -31,12 +31,7 @@ Include below javascript library in your web.
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- 
- **INCLUDE ONE OF THIS SCRIPT**
- LIVE
  <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.6/js/MOLPay_seamless.deco.js"></script>
- STAGING
- <script src="https://pay.molpay.com/MOLPay/API/seamless/3.6/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
