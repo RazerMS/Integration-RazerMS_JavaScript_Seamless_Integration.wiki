@@ -155,7 +155,7 @@ No | Code | Description| Type
 31. | polipayment| POLi Payment | Indirect Internet Banking
 32. | cash-epay| e-pay| Physical Payment
 33. | WEBCASH | WEBCASH | WEBCASH
-34. | PEXPLUS| PEx+| Wallet
+34. | PEXPLUS| PEx+| Direct Internet Banking
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
