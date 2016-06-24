@@ -98,6 +98,7 @@ mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All 
 mpstimer | n | *O* | Duration of payment. Value in minutes. Set 0 to disable this feature
 mpstimerbox | ans | *C* | Element id or class name to show the timer. Mandatory when timer is enable. E.g. #timercounter, .timercounter
 mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page.
+mpstokenstatus | True/False | *O* | To tokenized the transaction.
 
 Appendix A: Data Type Details
 --------------------------------
