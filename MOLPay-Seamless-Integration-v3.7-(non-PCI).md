@@ -1,6 +1,10 @@
 Seamless Integration
 =======================================
 
+Latest update: 2016/07/25
+
+- Add new optional parameter for Credit Card transaction type.
+
 Latest update: 2016/06/17
 
 - Add new Payment Channel: PEx+
