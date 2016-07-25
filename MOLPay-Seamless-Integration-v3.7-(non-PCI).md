@@ -99,6 +99,7 @@ mpstimer | n | *O* | Duration of payment. Value in minutes. Set 0 to disable thi
 mpstimerbox | ans | *C* | Element id or class name to show the timer. Mandatory when timer is enable. E.g. #timercounter, .timercounter
 mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page.
 mpstokenstatus | n[0/1] | *O* | To tokenized the transaction.
+mpstcctype | a{4} | *O* | Available value is SALS = Capture Transaction (Default), AUTH = Authorize Transaction
 
 Appendix A: Data Type Details
 --------------------------------
