@@ -158,7 +158,7 @@ No | Code | Description| Type
 32. | cash-epay| e-pay| Physical Payment
 33. | WEBCASH | WEBCASH | WEBCASH
 34. | PEXPLUS| PEx+| Direct Internet Banking
-35. | jompay| JOMPay| Physical Payment
+35. | jompay| JOMPay| Indirect Internet Banking
 36. | Cash-Esapay| Cash Esapay| Physical Payment
 
 Data attributes for individual MOLPay seamless
