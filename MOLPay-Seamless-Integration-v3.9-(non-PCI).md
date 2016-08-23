@@ -105,6 +105,15 @@ mpstimerbox | ans | *C* | Element id or class name to show the timer. Mandatory 
 mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page.
 mpstokenstatus | n[0/1] | *O* | To tokenized the transaction.
 mpstcctype | a{4} | *O* | Available value is SALS = Capture Transaction (Default), AUTH = Authorize Transaction
+mpsextra |	a{8..65535} |	*O*	| Format: 
+1#|sub_merchant:amount
+
+Example:
+1#mpd_tonton:10.00
+
+Encoding:
+base64_encode(“1#mpd_tonton:10.00”)
+
 
 Appendix A: Data Type Details
 --------------------------------
