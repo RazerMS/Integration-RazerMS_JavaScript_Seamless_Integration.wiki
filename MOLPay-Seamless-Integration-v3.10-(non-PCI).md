@@ -38,13 +38,13 @@ Example 2
 ---------
 ![Seamless Demo Picture](http://www.molpay.com/seamless-demo-v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](http://www.molpay.com/seamless-demo-v3.9/index.html) or [download](http://www.molpay.com/seamless-demo-v3.9/download/seamless-demo-v3.9.zip).
+View our [demo](http://www.molpay.com/seamless-demo-v3.10/index.html) or [download](http://www.molpay.com/seamless-demo-v3.10/download/seamless-demo-v3.10.zip).
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](http://www.molpay.com/seamless-demo-v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo](http://www.molpay.com/seamless-demo-v3.9/index2.html) or [download](http://www.molpay.com/seamless-demo-v3.9/download/seamless-demo-v3.9.zip).
+View our [demo](http://www.molpay.com/seamless-demo-v3.10/index2.html) or [download](http://www.molpay.com/seamless-demo-v3.10/download/seamless-demo-v3.10.zip).
 
 Usage
 -----
@@ -172,7 +172,7 @@ No | Code | Description| Type
 41. | TH_PB_CASH| Paysbuy CASH | Physical Payment
 42. | FPX_OCBC| FPX OCBC Bank| Online Banking
 43. | FPX_SCB| FPX Standard Chartered Bank | Online Banking
-44. | FPX_ABB| FPX AmBank | Online Banking
+44. | FPX_ABB| FPX Affin Bank Berhad| Online Banking
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
