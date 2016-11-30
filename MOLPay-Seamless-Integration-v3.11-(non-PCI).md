@@ -241,6 +241,7 @@ No | Code | Description| Type
 77. | vtcpay-abbank| VTC Pay Channels (AB Bank)| Online Banking
 78. | vtcpay-lienvietpostbank| VTC Pay Channels (Lienviet Bank)| Online Banking
 79. | vtcpay-bvb| VTC Pay Channels (Baoviet Bank)| Online Banking
+80. | singpost | Cash-SAM | Physical Payment
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
