@@ -39,6 +39,7 @@ Latest update: 2016/11/10
    - vtcpay-abbank
    - vtcpay-lienvietpostbank
    - vtcpay-bvb
+   - Cash-SAM
 
 Important
 --------------------
