@@ -135,7 +135,7 @@ mpstimer | n | *O* | Duration of payment. Value in minutes. Set 0 to disable thi
 mpstimerbox | ans | *C* | Element id or class name to show the timer. Mandatory when timer is enable. E.g. #timercounter, .timercounter
 mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page.
 mpstokenstatus | n[0/1] | *O* | To tokenized the transaction. 
-mpscash_waittime | n[1..48] | *O* | Hour before cash payment is expired
+mpscash_waittime | n[0..48] | *O* | Hour before cash payment is expired
 mpstcctype | a{4} | *O* | Available value is SALS = Capture Transaction (Default), AUTH = Authorize Transaction
 mpsextra |	a{8..65535} |	*O* | Format: <br/>NumOfMer#merA : amtA &#124; merB : amtB &#124; merC : amtC (without space) E.g:3#samsung:30.10&#124;doorstep:120.00&#124;senQ:15.99
 
