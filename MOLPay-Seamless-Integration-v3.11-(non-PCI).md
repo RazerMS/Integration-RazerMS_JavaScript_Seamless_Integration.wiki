@@ -188,7 +188,6 @@ No | Code | Description| Type
 23. | FPX_BSN| FPX Bank Simpanan Nasional | Online Banking
 24. | FPX_ABMB| FPX Alliance Bank Malaysia Berhad | Online Banking
 25. | FPX_UOB| FPX United Overseas Bank| Online Banking
-26. | FPX_B2B| MyClear FPX B2B (Maybank2e, Bizchannel@cimb, iBizMuamalat, OCBC, Alliance BizSmart, etc.)  | Online Banking
 27. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
 28. | credit | Credit Card/ Debit Card | Credit Card
 29. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
