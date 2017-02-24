@@ -194,7 +194,7 @@ No | Code | Description| Type
 30. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
 31. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
 32. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
-33. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
+33. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card (obsolete)
 34. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
 35. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
 36. | paypal | PayPal | Credit Card
