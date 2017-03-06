@@ -4,9 +4,20 @@ Seamless Integration
 Latest update: 2017/01/19 
 
 - Add new Payment Channel (FPX channels): 
-   - fpx_abmb
-   - fpx_uob
-   - fpx_bsn
+   - fpx_abmb 
+   - fpx_uob 
+   - fpx_bsn 
+   - FPX_B2B 
+   - FPX_B2B_ABB 
+   - FPX_B2B_AMB 
+   - FPX_B2B_BIMB
+   - FPX_B2B_CIMB
+   - FPX_B2B_HLB 
+   - FPX_B2B_HSBC
+   - FPX_B2B_PBB 
+   - FPX_B2B_RHB
+   - FPX_B2B_UOB
+   - FPX_M2E
 
 Important
 --------------------
@@ -137,7 +148,7 @@ No | Code | Description| Type
 6. | maybank2u | Maybank(Maybank2u) | Online Banking
 7. | pbb  | PublicBank (PBB Online) | Online Banking
 8. | rhb  | RHB Bank(RHB Now) | Online Banking
-9. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
+9. | fpx  | MyClear FPX B2C (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
 10. | fpx_amb  | FPX Am Bank (Am Online) | Online Banking
 11. | fpx_bimb | FPX Bank Islam | Online Banking
 12. | fpx_cimbclicks | FPX CIMB Bank(CIMB Clicks) | Online Banking
@@ -211,7 +222,18 @@ No | Code | Description| Type
 80. | singpost | Cash-SAM | Physical Payment
 81. | fpx_abmb  | FPX Alliance Bank (Alliance Online) | Online Banking
 82. | fpx_uob  | FPX United Overseas Bank (UOB) | Online Banking
-82. | fpx_bsn  | FPX Bank Simpanan Nasional (myBSN) | Online Banking
+83. | fpx_bsn  | FPX Bank Simpanan Nasional (myBSN) | Online Banking
+84. | FPX_B2B  | MyClear FPX B2B (Maybank2e, BizChannel@CIMB, RHB Reflex, BizSmart, Bank Islam | Online Banking
+85. | FPX_B2B_ABB  | FPX B2B Affin Bank | Online Banking
+86. | FPX_B2B_AMB  | FPX B2B Ambank Berhad | Online Banking
+87. | FPX_B2B_BIMB  | FPX B2B Bank Islam Malaysia Berhad (BIMB) | Online Banking
+88. | FPX_B2B_CIMB  | FPX B2B BizChannel@CIMB (CIMB) | Online Banking
+89. | FPX_B2B_HLB | FPX B2B HongLeong Connect | Online Banking
+90. | FPX_B2B_HSBC  | FPX B2B HSBC | Online Banking
+91. | FPX_B2B_PBB  | FPX B2B Public Bank | Online Banking
+92. | FPX_B2B_RHB  | FPX B2B RHB Reflex | Online Banking
+93. | FPX_B2B_UOB  | FPX B2B United Overseas Bank | Online Banking
+94. | FPX_M2E  | FPX Maybank2e | Online Banking
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
