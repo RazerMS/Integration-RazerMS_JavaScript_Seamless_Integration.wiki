@@ -49,11 +49,11 @@ Example 2
 ---------
 ![Seamless Demo Picture](http://www.molpay.com/seamless-demo-v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](http://www.molpay.com/seamless-demo-v3.12/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.12/seamless-demo-v3.12.zip).
+View our [demo](https://dev.molpay.com/seamless-demo-v3.12/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.12/seamless-demo-v3.12.zip).
 
 Example 3 (Payment Timer Enable)
 --------------------------------
-![Seamless Demo Picture](http://www.molpay.com/seamless-demo-v3.6/images/seamless-demo-v3.6-withtimer.png)
+![Seamless Demo Picture](https://dev.molpay.com/seamless-demo-v3.6/images/seamless-demo-v3.6-withtimer.png)
 
 View our [demo](http://www.molpay.com/seamless-demo-v3.12/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.12/seamless-demo-v3.12.zip).
 
