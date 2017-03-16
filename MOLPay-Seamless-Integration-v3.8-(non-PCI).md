@@ -80,8 +80,8 @@ $( document ).ready(function() {
 
 Options can be passed via data attributes or JavaScript. For data attributes, append the option name to <code>data-</code>, as in <code>data-mpsamount=""</code>.
 
-Name | Data Type (size) | M/O | Description
---- | --- | --- | --- | ---
+| Nama | Data Type (size) | M/O | Description |
+| ------------- |:-------------|:-------------|-------------|
 mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
 mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
 mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
@@ -105,61 +105,61 @@ Appendix A: Data Type Details
 --------------------------------
 No | Code | Description
 ----|------|----
-1. | a | Letters, A-Za-z
-2. | n | Numbers, 0-9
-3. | s | Symbols, .:|?*,!&_-
-4. | {x} | Fixed length x
-5. | {y..x} | Length range: y – x
-6. | {y,x} | Number range: 0-9. 0-9
+|1. | a | Letters, A-Za-z
+|2. | n | Numbers, 0-9
+|3. | s | Symbols, .:|?*,!&_-
+|4. | {x} | Fixed length x
+|5. | {y..x} | Length range: y – x
+|6. | {y,x} | Number range: 0-9. 0-9
 
 Appendix B: M/O Details
 --------------------------------
 No | Code | Description
 ----|------|----
-1. | M | Mandatory field.
-2. | O | Optional field, value can be empty.
-3. | C | Conditional
+|1. | M | Mandatory field.
+|2. | O | Optional field, value can be empty.
+|3. | C | Conditional
 
 Appendix C: Channel details (mpschannel)
 --------------------------------
 No | Code | Description| Type
 ----|------|-----|--------
-1. | affinonline | Affin Bank(Affin Online) | Online Banking
-2. | amb  | Am Bank (Am Online) | Online Banking
-3. | bankislam | Bank Islam | Online Banking
-4. | cimbclicks | CIMB Bank(CIMB Clicks) | Online Banking
-5. | hlb  | Hong Leong Bank(HLB Connect) | Online Banking
-6. | maybank2u | Maybank(Maybank2u) | Online Banking
-7. | pbb  | PublicBank (PBB Online) | Online Banking
-8. | rhb  | RHB Bank(RHB Now) | Online Banking
-9. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
-10. | fpx_amb  | FPX Am Bank (Am Online) | Online Banking
-11. | fpx_bimb | FPX Bank Islam | Online Banking
-12. | fpx_cimbclicks | FPX CIMB Bank(CIMB Clicks) | Online Banking
-13. | fpx_hlb  | FPX Hong Leong Bank(HLB Connect) | Online Banking
-14. | fpx_mb2u | FPX Maybank(Maybank2u) | Online Banking
-15. | fpx_pbb  | FPX PublicBank (PBB Online) | Online Banking
-16. | fpx_rhb  | FPX RHB Bank(RHB Now) | Online Banking
-17. | molwallet | MOLWallet | Wallet
-18. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-19. | credit | Credit Card/ Debit Card | Credit Card
-20. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
-21. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
-22. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
-23. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
-24. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
-25. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
-26. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
-27. | paypal | PayPal | Credit Card
-28. | enetsD | eNETS | Online Banking
-29. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
-30. | alipay | Alipay.com  | Third-party Online Payment Platform
-31. | polipayment| POLi Payment | Indirect Internet Banking
-32. | cash-epay| e-pay| Physical Payment
-33. | WEBCASH | WEBCASH | WEBCASH
-34. | PEXPLUS| PEx+| Direct Internet Banking
-35. | jompay| JOMPay| Indirect Internet Banking
-36. | Cash-Esapay| Cash Esapay| Physical Payment
+|1. | affinonline | Affin Bank(Affin Online) | Online Banking
+|2. | amb  | Am Bank (Am Online) | Online Banking
+|3. | bankislam | Bank Islam | Online Banking
+|4. | cimbclicks | CIMB Bank(CIMB Clicks) | Online Banking
+|5. | hlb  | Hong Leong Bank(HLB Connect) | Online Banking
+|6. | maybank2u | Maybank(Maybank2u) | Online Banking
+|7. | pbb  | PublicBank (PBB Online) | Online Banking
+|8. | rhb  | RHB Bank(RHB Now) | Online Banking
+|9. | fpx  | MyClear FPX (Maybank2u, CIMB Clicks, HLB Connect, RHB Now, PBB Online, Bank Islam | Online Banking
+|10. | fpx_amb  | FPX Am Bank (Am Online) | Online Banking
+|11. | fpx_bimb | FPX Bank Islam | Online Banking
+|12. | fpx_cimbclicks | FPX CIMB Bank(CIMB Clicks) | Online Banking
+|13. | fpx_hlb  | FPX Hong Leong Bank(HLB Connect) | Online Banking
+|14. | fpx_mb2u | FPX Maybank(Maybank2u) | Online Banking
+|15. | fpx_pbb  | FPX PublicBank (PBB Online) | Online Banking
+|16. | fpx_rhb  | FPX RHB Bank(RHB Now) | Online Banking
+|17. | molwallet | MOLWallet | Wallet
+|18. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
+|19. | credit | Credit Card/ Debit Card | Credit Card
+|20. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
+|21. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
+|22. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
+|23. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
+|24. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
+|25. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
+|26. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
+|27. | paypal | PayPal | Credit Card
+|28. | enetsD | eNETS | Online Banking
+|29. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
+|30. | alipay | Alipay.com  | Third-party Online Payment Platform
+|31. | polipayment| POLi Payment | Indirect Internet Banking
+|32. | cash-epay| e-pay| Physical Payment
+|33. | WEBCASH | WEBCASH | WEBCASH
+|34. | PEXPLUS| PEx+| Direct Internet Banking
+|35. | jompay| JOMPay| Indirect Internet Banking
+|36. | Cash-Esapay| Cash Esapay| Physical Payment
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
