@@ -87,7 +87,7 @@ $( document ).ready(function() {
 
 Options can be passed via data attributes or JavaScript. For data attributes, append the option name to <code>data-</code>, as in <code>data-mpsamount=""</code>.
 
-Name | Data Type (size) | M/O | Description
+Name   |   Data Type (size)   |   M/O   |   Description
 --- | --- | --- | --- | ---
 mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
 mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code.
