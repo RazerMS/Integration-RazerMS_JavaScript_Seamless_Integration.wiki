@@ -234,9 +234,9 @@ Appendix C: Channel details (mpschannel)
 |92. | FPX_B2B_RHB  | FPX B2B RHB Reflex | Online Banking
 |93. | FPX_B2B_UOB  | FPX B2B United Overseas Bank | Online Banking
 |94. | FPX_M2E  | FPX Maybank2e | Online Banking
-|95. | fpx_kfh | Kuwait Finance House
-|96. | fpx_bkrm | Bank Kerjasama Rakyat Malaysia
-|97. | fpx_bmmb | Bank Muamalat
+|95. | fpx_kfh | Kuwait Finance House | Online Banking
+|96. | fpx_bkrm | Bank Kerjasama Rakyat Malaysia | Online Banking
+|97. | fpx_bmmb | Bank Muamalat | Online Banking
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
