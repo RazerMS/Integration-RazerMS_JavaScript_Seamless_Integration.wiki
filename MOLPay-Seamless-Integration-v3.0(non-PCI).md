@@ -117,9 +117,8 @@ No | Code | Description| Type
 |7. | maybank2u | Maybank(Maybank2u) | Online Banking
 |8. | pbb  | PublicBank (PBB Online) | Online Banking
 |9. | rhb  | RHB Bank(RHB Now) | Online Banking
-|10. | molwallet | MOLWallet | Wallet
-|11. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-|12. | credit | Credit Card/ Debit Card | Credit Card
+|10. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
+|11. | credit | Credit Card/ Debit Card | Credit Card
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
