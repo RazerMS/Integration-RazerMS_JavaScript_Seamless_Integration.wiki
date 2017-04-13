@@ -135,17 +135,15 @@ No | Code | Description| Type
 |7. | maybank2u | Maybank(Maybank2u) | Online Banking
 |8. | pbb  | PublicBank (PBB Online) | Online Banking
 |9. | rhb  | RHB Bank(RHB Now) | Online Banking
-|10. | molwallet | MOLWallet | Wallet
-|11. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-|12. | credit | Credit Card/ Debit Card | Credit Card
-|13. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
-|14. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
-|15. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
-|16. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
-|17. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
-|18. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
-|19. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
-|20. | paypal| PayPal | Credit Card
+|10. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
+|11. | credit | Credit Card/ Debit Card | Credit Card
+|12. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
+|13. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
+|14. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
+|15. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
+|16. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
+|17. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
+|18. | paypal| PayPal | Credit Card
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
