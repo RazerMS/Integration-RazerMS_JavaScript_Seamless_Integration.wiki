@@ -230,7 +230,7 @@ Appendix C: Channel details (mpschannel)
 |101. | NL_DAB_ATM | DongA JSC Bank (DongA Bank) | ATM Online
 |102. | NL_DAB_IB | DongA JSC Bank (DongA Bank) | Internet Banking
 |103. | NL_TCB_ATM | The Vietnam Technological and Commercial JSC Bank (Techcombank) | ATM Online
-|104. | NL_TCB_IB | The Vietnam Technological and Commercial JSC Bank (Techcombank)
+|104. | NL_TCB_IB | The Vietnam Technological and Commercial JSC Bank (Techcombank) | Internet Banking
 |105. | NL_MB_ATM | Military JSC Bank (MB) | ATM Online
 |106. | NL_VIB_ATM | Vietnam International Bank (VIB) | ATM Online
 |107. | NL_ICB_ATM | Vietnam Joint Stock Commercial Bank for Industry and Trade (VietinBank) | ATM Online
