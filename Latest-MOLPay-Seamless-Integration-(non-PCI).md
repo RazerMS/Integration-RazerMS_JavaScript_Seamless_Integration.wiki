@@ -1,7 +1,7 @@
 Seamless Integration
 =======================================
 
-This page will include latest seamless version released by MOLPay RND Team.
+This page will include latest seamless version released by MOLPay Technical.
 
 Important
 --------------------
