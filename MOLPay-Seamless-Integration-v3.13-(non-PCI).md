@@ -227,33 +227,33 @@ Appendix C: Channel details (mpschannel)
 |96. | fpx_bkrm | Bank Kerjasama Rakyat Malaysia | Online Banking
 |97. | fpx_bmmb | Bank Muamalat | Online Banking
 |98. | mbbezpay | Maybank EZ Pay
-|99. | NL_VCB_ATM | Nganluong
-|100. | NL_VCB_IB |
-|101. | NL_DAB_ATM |
-|102. | NL_DAB_IB |
-|103. | NL_TCB_ATM |
-|104. | NL_TCB_IB |
-|105. | NL_MB_ATM |
-|106. | NL_VIB_ATM |
-|107. | NL_ICB_ATM |
-|108. | NL_EXB_ATM |
-|109. | NL_ACB_ATM |
-|110. | NL_HDB_ATM |
-|111. | NL_MSB_ATM |
-|112. | NL_NVB_ATM |
-|113. | NL_VAB_ATM |
-|114. | NL_VPB_ATM |
-|115. | NL_SCB_ATM |
-|116. | NL_GPB_ATM |
-|117. | NL_AGB_ATM |
-|118. | NL_BIDV_ATM |
-|119. | NL_BIDV_IB |
-|120. | NL_OJB_ATM |
-|121. | NL_PGB_ATM |
-|122. | NL_SHB_ATM |
-|123. | NL_TPB_ATM |
-|124. | NL_NAB_ATM |
-|125. | NL_SGB_ATM |
+|99. | NL_VCB_ATM | Bank for Foreign Trade of Vietnam (Vietcombank) | ATM Online
+|100. | NL_VCB_IB | Bank for Foreign Trade of Vietnam (Vietcombank) | Internet Banking
+|101. | NL_DAB_ATM | DongA JSC Bank (DongA Bank) | ATM Online
+|102. | NL_DAB_IB | DongA JSC Bank (DongA Bank) | Internet Banking
+|103. | NL_TCB_ATM | The Vietnam Technological and Commercial JSC Bank (Techcombank) | ATM Online
+|104. | NL_TCB_IB | The Vietnam Technological and Commercial JSC Bank (Techcombank)
+|105. | NL_MB_ATM | Military JSC Bank (MB) | ATM Online
+|106. | NL_VIB_ATM | Vietnam International Bank (VIB) | ATM Online
+|107. | NL_ICB_ATM | Vietnam Joint Stock Commercial Bank for Industry and Trade (VietinBank) | ATM Online
+|108. | NL_EXB_ATM | Vietnam Export Import Commercial Joint Stock Bank (Eximbank) | ATM Online
+|109. | NL_ACB_ATM | Asia Commercial Bank (ACB) | ATM Online
+|110. | NL_HDB_ATM | HoChiMinh City Development Joint Stock Commercial Bank (HDBank) | ATM Online
+|111. | NL_MSB_ATM | Vietnam Maritime Commercial Joint Stock Bank (MaritimeBank) | ATM Online
+|112. | NL_NVB_ATM | 
+|113. | NL_VAB_ATM | Vietnam Asia Commercial Joint Stock Bank (VietA Bank) | ATM Online
+|114. | NL_VPB_ATM | Vietnam Prosperity Bank (VPBank) | ATM Online
+|115. | NL_SCB_ATM | 
+|116. | NL_GPB_ATM | Global Petro Commercial Joint Stock Bank (GPBank) | ATM Online
+|117. | NL_AGB_ATM | Vietnam Bank For Agriculture and Rural Development (Agribank) | ATM Online
+|118. | NL_BIDV_ATM | Bank for Investment & Dof Vietnam (BIDV) | ATM Online
+|119. | NL_BIDV_IB | Bank for Investment & Dof Vietnam (BIDV) | Internet Banking
+|120. | NL_OJB_ATM | Ocean Commercial One Member Limited Liability Bank (OceanBank) | ATM Online
+|121. | NL_PGB_ATM | Petrolimex Group Commercial Joint Stock Bank (PGBank) | ATM Online
+|122. | NL_SHB_ATM | Saigon Hanoi Commercial Joint Stock Bank (SHB) | ATM Online
+|123. | NL_TPB_ATM | Tien Phong Commercial Joint Stock Bank (TienPhongBank) | ATM Online
+|124. | NL_NAB_ATM | Nam A commercial joint stock bank (NamABank) | ATM Online
+|125. | NL_SGB_ATM | Sai Gon Bank for Industry and Trade (Saigon Bank) | ATM Online
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
