@@ -143,9 +143,9 @@ Appendix C: Channel details (mpschannel)
 | 14.  |  fpx_mb2u 					|	FPX Maybank(Maybank2u)																	|	Online Banking											|	MYR 
 | 15.  |  fpx_pbb 					|	FPX PublicBank (PBB Online)																|	Online Banking											|	MYR 
 | 16.  |  fpx_rhb 					|	FPX RHB Bank(RHB Now)																	|	Online Banking											|	MYR 
-| 17.  |  FPX_OCBC 					|	FPX OCBC Bank 																			|	Online Banking											|	MYR 
-| 18.  |  FPX_SCB 					|	FPX Standard Chartered Bank 															|	Online Banking											|	MYR 
-| 19.  |  FPX_ABB 					|	FPX Affin Bank Berhad 																	|	Online Banking											|	MYR 
+| 17.  |  fpx_ocbc 					|	FPX OCBC Bank 																			|	Online Banking											|	MYR 
+| 18.  |  fpx_scb 					|	FPX Standard Chartered Bank 															|	Online Banking											|	MYR 
+| 19.  |  fpx_abb 					|	FPX Affin Bank Berhad 																	|	Online Banking											|	MYR 
 | 20.  |  fpx_abmb					|	FPX Alliance Bank (Alliance Online) 													|	Online Banking											|	MYR 
 | 21.  |  fpx_uob					|	FPX United Overseas Bank (UOB)															|	Online Banking											|	MYR 
 | 22.  |  fpx_bsn					|	FPX Bank Simpanan Nasional (myBSN)														|	Online Banking											|	MYR 
