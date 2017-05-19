@@ -1,10 +1,10 @@
 Seamless Integration
 =======================================
 
-Latest update: 2017/05/16 
+Latest update: 2017/05/18 
 
 - Add new Payment Channel: 
-   - CIMB-VA
+   - FPX_HSBC
 
 Important
 --------------------
