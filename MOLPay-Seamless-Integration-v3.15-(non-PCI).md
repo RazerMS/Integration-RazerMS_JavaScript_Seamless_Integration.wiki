@@ -22,7 +22,7 @@ Include below javascript library in your web.
 ```html
  <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.14/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.15/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
@@ -36,13 +36,13 @@ Example 2
 ---------
 ![Seamless Demo Picture](http://www.molpay.com/seamless-demo-v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](http://www.molpay.com/seamless-demo-v3.14/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.14/seamless-demo-v3.14.zip).
+View our [demo](http://www.molpay.com/seamless-demo-v3.15/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.15/seamless-demo-v3.15.zip).
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](http://www.molpay.com/seamless-demo-v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo](http://www.molpay.com/seamless-demo-v3.14/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.14/seamless-demo-v3.14.zip).
+View our [demo](http://www.molpay.com/seamless-demo-v3.15/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.15/seamless-demo-v3.15.zip).
 
 Usage
 -----
