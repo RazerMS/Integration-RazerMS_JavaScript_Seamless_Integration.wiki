@@ -251,15 +251,15 @@ Appendix C: Channel details (mpschannel)
 | 122. |  NL_VPB_ATM 				|	Vietnam Prosperity Bank (VPBank) 														|	ATM Online												|	VND, USD
 | 123. |  NL_SCB_ATM 				|	Saigon Thuong Tin Commercial Joint Stock Bank (Sacombank) 								|	ATM Online												|	VND, USD
 | 124. |  NL_GPB_ATM 				|	Global Petro Commercial Joint Stock Bank (GPBank) 										|	ATM Online												|	VND, USD
-| 119. |  NL_AGB_ATM 				|	Vietnam Bank For Agriculture and Rural Development (Agribank) 							|	ATM Online												|	VND, USD
-| 120. |  NL_BIDV_ATM 				|	Bank for Investment & Dof Vietnam (BIDV) 												|	ATM Online												|	VND, USD
-| 121. |  NL_BIDV_IB 				|	Bank for Investment & Dof Vietnam (BIDV) 												|	Internet Banking										|	VND, USD
-| 122. |  NL_OJB_ATM 				|	Ocean Commercial One Member Limited Liability Bank (OceanBank) 							|	ATM Online												|	VND, USD
-| 123. |  NL_PGB_ATM 				|	Petrolimex Group Commercial Joint Stock Bank (PGBank) 									|	ATM Online												|	VND, USD
-| 124. |  NL_SHB_ATM 				|	Saigon Hanoi Commercial Joint Stock Bank (SHB) 											|	ATM Online												|	VND, USD
-| 125. |  NL_TPB_ATM 				|	Tien Phong Commercial Joint Stock Bank (TienPhongBank) 									|	ATM Online												|	VND, USD
-| 126. |  NL_NAB_ATM 				|	Nam A commercial joint stock bank (NamABank) 											|	ATM Online												|	VND, USD
-| 127. |  NL_SGB_ATM 				|	Sai Gon Bank for Industry and Trade (Saigon Bank) 										|	ATM Online												|	VND, USD
+| 125. |  NL_AGB_ATM 				|	Vietnam Bank For Agriculture and Rural Development (Agribank) 							|	ATM Online												|	VND, USD
+| 126. |  NL_BIDV_ATM 				|	Bank for Investment & Dof Vietnam (BIDV) 												|	ATM Online												|	VND, USD
+| 127. |  NL_BIDV_IB 				|	Bank for Investment & Dof Vietnam (BIDV) 												|	Internet Banking										|	VND, USD
+| 128. |  NL_OJB_ATM 				|	Ocean Commercial One Member Limited Liability Bank (OceanBank) 							|	ATM Online												|	VND, USD
+| 129. |  NL_PGB_ATM 				|	Petrolimex Group Commercial Joint Stock Bank (PGBank) 									|	ATM Online												|	VND, USD
+| 130. |  NL_SHB_ATM 				|	Saigon Hanoi Commercial Joint Stock Bank (SHB) 											|	ATM Online												|	VND, USD
+| 131. |  NL_TPB_ATM 				|	Tien Phong Commercial Joint Stock Bank (TienPhongBank) 									|	ATM Online												|	VND, USD
+| 132. |  NL_NAB_ATM 				|	Nam A commercial joint stock bank (NamABank) 											|	ATM Online												|	VND, USD
+| 133. |  NL_SGB_ATM 				|	Sai Gon Bank for Industry and Trade (Saigon Bank) 										|	ATM Online												|	VND, USD
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
