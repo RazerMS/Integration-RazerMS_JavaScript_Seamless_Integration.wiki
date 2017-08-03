@@ -144,24 +144,23 @@ No | Code | Description| Type
 |14. | fpx_mb2u | FPX Maybank(Maybank2u) | Online Banking
 |15. | fpx_pbb  | FPX PublicBank (PBB Online) | Online Banking
 |16. | fpx_rhb  | FPX RHB Bank(RHB Now) | Online Banking
-|17. | molwallet | MOLWallet | Wallet
-|18. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-|19. | credit | Credit Card/ Debit Card | Credit Card
-|20. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
-|21. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
-|22. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
-|23. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
-|24. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
-|25. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
-|26. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
-|27. | paypal | PayPal | Credit Card
-|28. | enetsD | eNETS | Online Banking
-|29. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
-|30. | alipay | Alipay.com  | Third-party Online Payment Platform
-|31. | polipayment| POLi Payment | Indirect Internet Banking
-|32. | cash-epay| e-pay| Physical Payment
-|33. | WEBCASH | WEBCASH | WEBCASH
-|34. | PEXPLUS| PEx+| Direct Internet Banking
+|17. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
+|18. | credit | Credit Card/ Debit Card | Credit Card
+|19. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
+|20. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
+|21. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
+|22. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
+|23. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
+|24. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
+|25. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
+|26. | paypal | PayPal | Credit Card
+|27. | enetsD | eNETS | Online Banking
+|28. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
+|29. | alipay | Alipay.com  | Third-party Online Payment Platform
+|30. | polipayment| POLi Payment | Indirect Internet Banking
+|31. | cash-epay| e-pay| Physical Payment
+|32. | WEBCASH | WEBCASH | WEBCASH
+|33. | PEXPLUS| PEx+| Direct Internet Banking
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
