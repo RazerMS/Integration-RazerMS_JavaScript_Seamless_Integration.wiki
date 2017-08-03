@@ -145,115 +145,114 @@ Appendix C: Channel details (mpschannel)
 |14. | fpx_mb2u | FPX Maybank(Maybank2u) | Online Banking
 |15. | fpx_pbb  | FPX PublicBank (PBB Online) | Online Banking
 |16. | fpx_rhb  | FPX RHB Bank(RHB Now) | Online Banking
-|17. | molwallet | MOLWallet | Wallet
-|18. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-|19. | credit | Credit Card/ Debit Card | Credit Card
-|20. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
-|21. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
-|22. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
-|23. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
-|24. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
-|25. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
-|26. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
-|27. | paypal | PayPal | Credit Card
-|28. | enetsD | eNETS | Online Banking
-|29. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
-|30. | alipay | Alipay.com  | Third-party Online Payment Platform
-|31. | polipayment| POLi Payment | Indirect Internet Banking
-|32. | cash-epay| e-pay| Physical Payment
-|33. | WEBCASH | WEBCASH | WEBCASH
-|34. | PEXPLUS| PEx+| Direct Internet Banking
-|35. | jompay| JOMPay| Indirect Internet Banking
-|36. | Cash-Esapay| Cash Esapay| Physical Payment
-|37. | TH_PB_SCBPN| Paysbuy SCBPN | Direct Internet Banking
-|38. | TH_PB_KTBPN| Paysbuy KTBPN | Direct Internet Banking
-|39. | TH_PB_BBLPN| Paysbuy BBLPN | Direct Internet Banking
-|40. | TH_PB_BAYPN| Paysbuy BAYPN | Direct Internet Banking
-|41. | TH_PB_CASH| Paysbuy CASH | Physical Payment
-|42. | FPX_OCBC| FPX OCBC Bank| Online Banking
-|43. | FPX_SCB| FPX Standard Chartered Bank | Online Banking
-|44. | FPX_ABB| FPX Affin Bank Berhad| Online Banking
-|45. | vtcpay-ewallet| VTC Pay Channels (E-Wallet)| Online Banking
-|46. | vtcpay-bank| VTC Pay Channels (Banks)| Online Banking
-|47. | vtcpay-credit| VTC Pay Channels (Credit Card)| Online Banking
-|48. | vtcpay-ewalletbank| VTC Pay Channels (E-Wallet & Banks)| Online Banking
-|49. | vtcpay-ewalletcredit| VTC Pay Channels (E-Wallet & Credit Card)| Online Banking
-|50. | vtcpay-bankcredit| VTC Pay Channels (Banks & Credit Card| Online Banking
-|51. | vtcpay-vietcombank| VTC Pay Channels (Vietcombank)| Online Banking
-|52. | vtcpay-techcombank| VTC Pay Channels (Techcom Bank)| Online Banking
-|53. | vtcpay-mb| VTC Pay Channels (MB)| Online Banking
-|54. | vtcpay-vietinbank| VTC Pay Channels (Vietin Bank)| Online Banking
-|55. | vtcpay-agribank| VTC Pay Channels (Agribank)| Online Banking
-|56. | vtcpay-dongabank| VTC Pay Channels (Dong A Bank)| Online Banking
-|57. | vtcpay-oceanbank| VTC Pay Channels (Ocean Bank)| Online Banking
-|58. | vtcpay-bidv| VTC Pay Channels (BIDV)| Online Banking
-|59. | vtcpay-shb| VTC Pay Channels (SHB)| Online Banking
-|60. | vtcpay-vib| VTC Pay Channels (VIB)| Online Banking
-|61. | vtcpay-maritimebank| VTC Pay Channels (Maritime Bank)| Online Banking
-|62. | vtcpay-eximbank| VTC Pay Channels (Eximbank)| Online Banking
-|63. | vtcpay-acb| VTC Pay Channels (ACB)| Online Banking
-|64. | vtcpay-hdbank| VTC Pay Channels (HD Bank)| Online Banking
-|65. | vtcpay-namabank| VTC Pay Channels (Nam A Bank)| Online Banking
-|66. | vtcpay-saigonbank| VTC Pay Channels (Saigon Bank)| Online Banking
-|67. | vtcpay-sacombank| VTC Pay Channels (Sacombank)| Online Banking
-|68. | vtcpay-vietabank| VTC Pay Channels (Viet A Bank)| Online Banking
-|69. | vtcpay-vpbank| VTC Pay Channels (VP Bank)| Online Banking
-|70. | vtcpay-tienphongbank| VTC Pay Channels (TP Bank)| Online Banking
-|71. | vtcpay-seaabank| VTC Pay Channels (Sea Bank)| Online Banking
-|72. | vtcpay-pgbank| VTC Pay Channels (PG Bank)| Online Banking
-|73. | vtcpay-navibank| VTC Pay Channels (Navi Bank)| Online Banking
-|74. | vtcpay-gpbank| VTC Pay Channels (GP Bank)| Online Banking
-|75. | vtcpay-bacabank| VTC Pay Channels (Bac A Bank)| Online Banking
-|76. | vtcpay-phuongdong| VTC Pay Channels (Local Bank)| Online Banking
-|77. | vtcpay-abbank| VTC Pay Channels (AB Bank)| Online Banking
-|78. | vtcpay-lienvietpostbank| VTC Pay Channels (Lienviet Bank)| Online Banking
-|79. | vtcpay-bvb| VTC Pay Channels (Baoviet Bank)| Online Banking
-|80. | singpost | Cash-SAM | Physical Payment
-|81. | fpx_abmb  | FPX Alliance Bank (Alliance Online) | Online Banking
-|82. | fpx_uob  | FPX United Overseas Bank (UOB) | Online Banking
-|83. | fpx_bsn  | FPX Bank Simpanan Nasional (myBSN) | Online Banking
-|84. | FPX_B2B  | MyClear FPX B2B (Maybank2e, BizChannel@CIMB, RHB Reflex, BizSmart, Bank Islam | Online Banking
-|85. | FPX_B2B_ABB  | FPX B2B Affin Bank | Online Banking
-|86. | FPX_B2B_AMB  | FPX B2B Ambank Berhad | Online Banking
-|87. | FPX_B2B_BIMB  | FPX B2B Bank Islam Malaysia Berhad (BIMB) | Online Banking
-|88. | FPX_B2B_CIMB  | FPX B2B BizChannel@CIMB (CIMB) | Online Banking
-|89. | FPX_B2B_HLB | FPX B2B HongLeong Connect | Online Banking
-|90. | FPX_B2B_HSBC  | FPX B2B HSBC | Online Banking
-|91. | FPX_B2B_PBB  | FPX B2B Public Bank | Online Banking
-|92. | FPX_B2B_RHB  | FPX B2B RHB Reflex | Online Banking
-|93. | FPX_B2B_UOB  | FPX B2B United Overseas Bank | Online Banking
-|94. | FPX_M2E  | FPX Maybank2e | Online Banking
-|95. | fpx_kfh | Kuwait Finance House | Online Banking
-|96. | fpx_bkrm | Bank Kerjasama Rakyat Malaysia | Online Banking
-|97. | fpx_bmmb | Bank Muamalat | Online Banking
-|98. | mbbezpay | Maybank EZ Pay
-|99. | NL_VCB_ATM | Bank for Foreign Trade of Vietnam (Vietcombank) | ATM Online
-|100. | NL_VCB_IB | Bank for Foreign Trade of Vietnam (Vietcombank) | Internet Banking
-|101. | NL_DAB_ATM | DongA JSC Bank (DongA Bank) | ATM Online
-|102. | NL_DAB_IB | DongA JSC Bank (DongA Bank) | Internet Banking
-|103. | NL_TCB_ATM | The Vietnam Technological and Commercial JSC Bank (Techcombank) | ATM Online
-|104. | NL_TCB_IB | The Vietnam Technological and Commercial JSC Bank (Techcombank) | Internet Banking
-|105. | NL_MB_ATM | Military JSC Bank (MB) | ATM Online
-|106. | NL_VIB_ATM | Vietnam International Bank (VIB) | ATM Online
-|107. | NL_ICB_ATM | Vietnam Joint Stock Commercial Bank for Industry and Trade (VietinBank) | ATM Online
-|108. | NL_EXB_ATM | Vietnam Export Import Commercial Joint Stock Bank (Eximbank) | ATM Online
-|109. | NL_ACB_ATM | Asia Commercial Bank (ACB) | ATM Online
-|110. | NL_HDB_ATM | HoChiMinh City Development Joint Stock Commercial Bank (HDBank) | ATM Online
-|111. | NL_MSB_ATM | Vietnam Maritime Commercial Joint Stock Bank (MaritimeBank) | ATM Online
-|112. | NL_NVB_ATM | 
-|113. | NL_VAB_ATM | Vietnam Asia Commercial Joint Stock Bank (VietA Bank) | ATM Online
-|114. | NL_VPB_ATM | Vietnam Prosperity Bank (VPBank) | ATM Online
-|115. | NL_SCB_ATM | 
-|116. | NL_GPB_ATM | Global Petro Commercial Joint Stock Bank (GPBank) | ATM Online
-|117. | NL_AGB_ATM | Vietnam Bank For Agriculture and Rural Development (Agribank) | ATM Online
-|118. | NL_BIDV_ATM | Bank for Investment & Dof Vietnam (BIDV) | ATM Online
-|119. | NL_BIDV_IB | Bank for Investment & Dof Vietnam (BIDV) | Internet Banking
-|120. | NL_OJB_ATM | Ocean Commercial One Member Limited Liability Bank (OceanBank) | ATM Online
-|121. | NL_PGB_ATM | Petrolimex Group Commercial Joint Stock Bank (PGBank) | ATM Online
-|122. | NL_SHB_ATM | Saigon Hanoi Commercial Joint Stock Bank (SHB) | ATM Online
-|123. | NL_TPB_ATM | Tien Phong Commercial Joint Stock Bank (TienPhongBank) | ATM Online
-|124. | NL_NAB_ATM | Nam A commercial joint stock bank (NamABank) | ATM Online
-|125. | NL_SGB_ATM | Sai Gon Bank for Industry and Trade (Saigon Bank) | ATM Online
+|17. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
+|18. | credit | Credit Card/ Debit Card | Credit Card
+|19. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
+|20. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
+|21. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
+|22. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
+|23. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
+|24. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
+|25. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
+|26. | paypal | PayPal | Credit Card
+|27. | enetsD | eNETS | Online Banking
+|28. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
+|29. | alipay | Alipay.com  | Third-party Online Payment Platform
+|30. | polipayment| POLi Payment | Indirect Internet Banking
+|31. | cash-epay| e-pay| Physical Payment
+|32. | WEBCASH | WEBCASH | WEBCASH
+|33. | PEXPLUS| PEx+| Direct Internet Banking
+|34. | jompay| JOMPay| Indirect Internet Banking
+|35. | Cash-Esapay| Cash Esapay| Physical Payment
+|36. | TH_PB_SCBPN| Paysbuy SCBPN | Direct Internet Banking
+|37. | TH_PB_KTBPN| Paysbuy KTBPN | Direct Internet Banking
+|38. | TH_PB_BBLPN| Paysbuy BBLPN | Direct Internet Banking
+|39. | TH_PB_BAYPN| Paysbuy BAYPN | Direct Internet Banking
+|40. | TH_PB_CASH| Paysbuy CASH | Physical Payment
+|41. | FPX_OCBC| FPX OCBC Bank| Online Banking
+|42. | FPX_SCB| FPX Standard Chartered Bank | Online Banking
+|43. | FPX_ABB| FPX Affin Bank Berhad| Online Banking
+|44. | vtcpay-ewallet| VTC Pay Channels (E-Wallet)| Online Banking
+|45. | vtcpay-bank| VTC Pay Channels (Banks)| Online Banking
+|46. | vtcpay-credit| VTC Pay Channels (Credit Card)| Online Banking
+|47. | vtcpay-ewalletbank| VTC Pay Channels (E-Wallet & Banks)| Online Banking
+|48. | vtcpay-ewalletcredit| VTC Pay Channels (E-Wallet & Credit Card)| Online Banking
+|49. | vtcpay-bankcredit| VTC Pay Channels (Banks & Credit Card| Online Banking
+|50. | vtcpay-vietcombank| VTC Pay Channels (Vietcombank)| Online Banking
+|51. | vtcpay-techcombank| VTC Pay Channels (Techcom Bank)| Online Banking
+|52. | vtcpay-mb| VTC Pay Channels (MB)| Online Banking
+|53. | vtcpay-vietinbank| VTC Pay Channels (Vietin Bank)| Online Banking
+|54. | vtcpay-agribank| VTC Pay Channels (Agribank)| Online Banking
+|55. | vtcpay-dongabank| VTC Pay Channels (Dong A Bank)| Online Banking
+|56. | vtcpay-oceanbank| VTC Pay Channels (Ocean Bank)| Online Banking
+|57. | vtcpay-bidv| VTC Pay Channels (BIDV)| Online Banking
+|58. | vtcpay-shb| VTC Pay Channels (SHB)| Online Banking
+|59. | vtcpay-vib| VTC Pay Channels (VIB)| Online Banking
+|60. | vtcpay-maritimebank| VTC Pay Channels (Maritime Bank)| Online Banking
+|61. | vtcpay-eximbank| VTC Pay Channels (Eximbank)| Online Banking
+|62. | vtcpay-acb| VTC Pay Channels (ACB)| Online Banking
+|63. | vtcpay-hdbank| VTC Pay Channels (HD Bank)| Online Banking
+|64. | vtcpay-namabank| VTC Pay Channels (Nam A Bank)| Online Banking
+|65. | vtcpay-saigonbank| VTC Pay Channels (Saigon Bank)| Online Banking
+|66. | vtcpay-sacombank| VTC Pay Channels (Sacombank)| Online Banking
+|67. | vtcpay-vietabank| VTC Pay Channels (Viet A Bank)| Online Banking
+|68. | vtcpay-vpbank| VTC Pay Channels (VP Bank)| Online Banking
+|69. | vtcpay-tienphongbank| VTC Pay Channels (TP Bank)| Online Banking
+|70. | vtcpay-seaabank| VTC Pay Channels (Sea Bank)| Online Banking
+|71. | vtcpay-pgbank| VTC Pay Channels (PG Bank)| Online Banking
+|72. | vtcpay-navibank| VTC Pay Channels (Navi Bank)| Online Banking
+|73. | vtcpay-gpbank| VTC Pay Channels (GP Bank)| Online Banking
+|74. | vtcpay-bacabank| VTC Pay Channels (Bac A Bank)| Online Banking
+|75. | vtcpay-phuongdong| VTC Pay Channels (Local Bank)| Online Banking
+|76. | vtcpay-abbank| VTC Pay Channels (AB Bank)| Online Banking
+|77. | vtcpay-lienvietpostbank| VTC Pay Channels (Lienviet Bank)| Online Banking
+|78. | vtcpay-bvb| VTC Pay Channels (Baoviet Bank)| Online Banking
+|79. | singpost | Cash-SAM | Physical Payment
+|80. | fpx_abmb  | FPX Alliance Bank (Alliance Online) | Online Banking
+|81. | fpx_uob  | FPX United Overseas Bank (UOB) | Online Banking
+|82. | fpx_bsn  | FPX Bank Simpanan Nasional (myBSN) | Online Banking
+|83. | FPX_B2B  | MyClear FPX B2B (Maybank2e, BizChannel@CIMB, RHB Reflex, BizSmart, Bank Islam | Online Banking
+|84. | FPX_B2B_ABB  | FPX B2B Affin Bank | Online Banking
+|85. | FPX_B2B_AMB  | FPX B2B Ambank Berhad | Online Banking
+|86. | FPX_B2B_BIMB  | FPX B2B Bank Islam Malaysia Berhad (BIMB) | Online Banking
+|87. | FPX_B2B_CIMB  | FPX B2B BizChannel@CIMB (CIMB) | Online Banking
+|88. | FPX_B2B_HLB | FPX B2B HongLeong Connect | Online Banking
+|89. | FPX_B2B_HSBC  | FPX B2B HSBC | Online Banking
+|90. | FPX_B2B_PBB  | FPX B2B Public Bank | Online Banking
+|91. | FPX_B2B_RHB  | FPX B2B RHB Reflex | Online Banking
+|92. | FPX_B2B_UOB  | FPX B2B United Overseas Bank | Online Banking
+|93. | FPX_M2E  | FPX Maybank2e | Online Banking
+|94. | fpx_kfh | Kuwait Finance House | Online Banking
+|95. | fpx_bkrm | Bank Kerjasama Rakyat Malaysia | Online Banking
+|96. | fpx_bmmb | Bank Muamalat | Online Banking
+|97. | mbbezpay | Maybank EZ Pay
+|98. | NL_VCB_ATM | Bank for Foreign Trade of Vietnam (Vietcombank) | ATM Online
+|99. | NL_VCB_IB | Bank for Foreign Trade of Vietnam (Vietcombank) | Internet Banking
+|100. | NL_DAB_ATM | DongA JSC Bank (DongA Bank) | ATM Online
+|101. | NL_DAB_IB | DongA JSC Bank (DongA Bank) | Internet Banking
+|102. | NL_TCB_ATM | The Vietnam Technological and Commercial JSC Bank (Techcombank) | ATM Online
+|103. | NL_TCB_IB | The Vietnam Technological and Commercial JSC Bank (Techcombank) | Internet Banking
+|104. | NL_MB_ATM | Military JSC Bank (MB) | ATM Online
+|105. | NL_VIB_ATM | Vietnam International Bank (VIB) | ATM Online
+|106. | NL_ICB_ATM | Vietnam Joint Stock Commercial Bank for Industry and Trade (VietinBank) | ATM Online
+|107. | NL_EXB_ATM | Vietnam Export Import Commercial Joint Stock Bank (Eximbank) | ATM Online
+|108. | NL_ACB_ATM | Asia Commercial Bank (ACB) | ATM Online
+|109. | NL_HDB_ATM | HoChiMinh City Development Joint Stock Commercial Bank (HDBank) | ATM Online
+|110. | NL_MSB_ATM | Vietnam Maritime Commercial Joint Stock Bank (MaritimeBank) | ATM Online
+|111. | NL_NVB_ATM | 
+|112. | NL_VAB_ATM | Vietnam Asia Commercial Joint Stock Bank (VietA Bank) | ATM Online
+|113. | NL_VPB_ATM | Vietnam Prosperity Bank (VPBank) | ATM Online
+|114. | NL_SCB_ATM | 
+|115. | NL_GPB_ATM | Global Petro Commercial Joint Stock Bank (GPBank) | ATM Online
+|116. | NL_AGB_ATM | Vietnam Bank For Agriculture and Rural Development (Agribank) | ATM Online
+|117. | NL_BIDV_ATM | Bank for Investment & Dof Vietnam (BIDV) | ATM Online
+|118. | NL_BIDV_IB | Bank for Investment & Dof Vietnam (BIDV) | Internet Banking
+|119. | NL_OJB_ATM | Ocean Commercial One Member Limited Liability Bank (OceanBank) | ATM Online
+|120. | NL_PGB_ATM | Petrolimex Group Commercial Joint Stock Bank (PGBank) | ATM Online
+|121. | NL_SHB_ATM | Saigon Hanoi Commercial Joint Stock Bank (SHB) | ATM Online
+|122. | NL_TPB_ATM | Tien Phong Commercial Joint Stock Bank (TienPhongBank) | ATM Online
+|123. | NL_NAB_ATM | Nam A commercial joint stock bank (NamABank) | ATM Online
+|124. | NL_SGB_ATM | Sai Gon Bank for Industry and Trade (Saigon Bank) | ATM Online
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
