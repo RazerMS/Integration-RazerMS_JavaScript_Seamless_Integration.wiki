@@ -145,34 +145,33 @@ No | Code | Description
 |14. | fpx_mb2u | FPX Maybank(Maybank2u) | Online Banking
 |15. | fpx_pbb  | FPX PublicBank (PBB Online) | Online Banking
 |16. | fpx_rhb  | FPX RHB Bank(RHB Now) | Online Banking
-|17. | molwallet | MOLWallet | Wallet
-|18. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
-|19. | credit | Credit Card/ Debit Card | Credit Card
-|20. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
-|21. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
-|22. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
-|23. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
-|24. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
-|25. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
-|26. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
-|27. | paypal | PayPal | Credit Card
-|28. | enetsD | eNETS | Online Banking
-|29. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
-|30. | alipay | Alipay.com  | Third-party Online Payment Platform
-|31. | polipayment| POLi Payment | Indirect Internet Banking
-|32. | cash-epay| e-pay| Physical Payment
-|33. | WEBCASH | WEBCASH | WEBCASH
-|34. | PEXPLUS| PEx+| Direct Internet Banking
-|35. | jompay| JOMPay| Indirect Internet Banking
-|36. | Cash-Esapay| Cash Esapay| Physical Payment
-|37. | TH_PB_SCBPN| Paysbuy SCBPN | Direct Internet Banking
-|38. | TH_PB_KTBPN| Paysbuy KTBPN | Direct Internet Banking
-|39. | TH_PB_BBLPN| Paysbuy BBLPN | Direct Internet Banking
-|40. | TH_PB_BAYPN| Paysbuy BAYPN | Direct Internet Banking
-|41. | TH_PB_CASH| Paysbuy CASH | Physical Payment
-|42. | FPX_OCBC| FPX OCBC Bank| Online Banking
-|43. | FPX_SCB| FPX Standard Chartered Bank | Online Banking
-|44. | FPX_ABB| FPX Affin Bank Berhad| Online Banking|
+|19. | cash-711 | 7-Eleven(MOLPay Cash) | Physical Payment
+|20. | credit | Credit Card/ Debit Card | Credit Card
+|21. | ATMVA | ATM Transfer via Permata Bank | Physical Payment
+|22. | dragonpay | Dragonpay | Indirect Internet Banking and Physical Payment
+|23. | paysbuy | PaysBuy | Indirect Internet Banking and Physical Payment
+|24. | Point-BCard | Bcard points | Wallet (BCard Loyalty Redemption)
+|25. | credit3 | Credit Card/ Debit Card | Multi Currency Credit Card
+|26. | NGANLUONG | NGANLUONG | Indirect Internet Banking and Physical Payment
+|27. | crossborder | Credit Card/ Debit Card | Multi Currency Credit Card
+|28. | paypal | PayPal | Credit Card
+|29. | enetsD | eNETS | Online Banking
+|30. | UPOP | China Union pay | Indirect Internet Banking and Physical Payment
+|31. | alipay | Alipay.com  | Third-party Online Payment Platform
+|32. | polipayment| POLi Payment | Indirect Internet Banking
+|33. | cash-epay| e-pay| Physical Payment
+|34. | WEBCASH | WEBCASH | WEBCASH
+|35. | PEXPLUS| PEx+| Direct Internet Banking
+|36. | jompay| JOMPay| Indirect Internet Banking
+|37. | Cash-Esapay| Cash Esapay| Physical Payment
+|38. | TH_PB_SCBPN| Paysbuy SCBPN | Direct Internet Banking
+|39. | TH_PB_KTBPN| Paysbuy KTBPN | Direct Internet Banking
+|40. | TH_PB_BBLPN| Paysbuy BBLPN | Direct Internet Banking
+|41. | TH_PB_BAYPN| Paysbuy BAYPN | Direct Internet Banking
+|42. | TH_PB_CASH| Paysbuy CASH | Physical Payment
+|43. | FPX_OCBC| FPX OCBC Bank| Online Banking
+|44. | FPX_SCB| FPX Standard Chartered Bank | Online Banking
+|45. | FPX_ABB| FPX Affin Bank Berhad| Online Banking|
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
