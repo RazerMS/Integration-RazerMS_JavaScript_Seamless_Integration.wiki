@@ -175,7 +175,7 @@ Appendix C: Channel details (mpschannel)
 | 46.  |  cash-epay 				|	e-pay																					|	Physical Payment										|	MYR 
 | 47.  |  WEBCASH 					|	WEBCASH																					|	WEBCASH													|	MYR 
 | 48.  |  PEXPLUS 					|	PEx+ 																					|	Direct Internet Banking									|	MYR 
-| 49.  |  jompay  					|	JOMPay 																					|	Indirect Internet Banking								|	MYR 
+| 49.  |  jompay  					|	MOLPay ATM 																					|	Indirect Internet Banking								|	MYR 
 | 50.  |  Cash-Esapay 				|	Cash Esapay 																			|	Physical Payment										|	MYR 
 | 51.  |  credit 					|	Credit Card/ Debit Card 																|	Credit Card												|	MYR 
 | 52.  |  mbbezpay					|	Maybank EZ Pay 																			|	Credit Card												|	MYR 
