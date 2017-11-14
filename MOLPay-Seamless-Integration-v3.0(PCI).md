@@ -69,26 +69,26 @@ $( document ).ready(function() {
 
 Options can be passed via data attributes or JavaScript. For data attributes, append the option name to <code>data-</code>, as in <code>data-mpsamount=""</code>.
 
-Name | Data Type (size) | M/O | Description
---- | --- | --- | --- | ---
-mpscardnumber | 16 Digits | *M* | Credit card number. E.g.: 5111111111111111
-mpsccmonth | 2 Digits | *M* | Credit card expired date for month. E.g.: 02
-mpsyear |  4 Digits | *M* | Credit card expired date for year. E.g.: 2014
-mpscvv | 3 Digits | *M* | Card verification value (CVV) printed at the back of credit card. E.g.: 111
-mpsbankname |  	String, 128 chars | *M* |  Bank issuer card name
-mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay.
-mpschannel |	an{3..32} |	*M* | credit
-mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01**
-mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant.
-mpsbill_name |	a{1..128} |	*M* |	Buyer name.
-mpsbill_email |	ans{1..128} |	*M* |	Buyer email.
-mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number.
-mpsbill_desc |	an{1..200} |	*M* |	Bill / Description provided by merchant / buyer.
-mpscountry |	a{2} |	*O* |	Buyer country.
-mpsvcode |	an{32} |*C* | This is the data integrity protection hash string vcode = md5( mpsamount & mpsmerchantid & mpsorderid & verify_key & mpscardnumber & mpsccmonth & mpsyear & mpscvv )
-mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc.
-mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default
-mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.
+| Name     | Data Type (size) | M/O | Description |
+| ---      | ---       | --- | --- |
+| mpscardnumber | 16 Digits | *M* | Credit card number. E.g: 5111111111111111 |
+| mpsccmonth | 2 Digits | *M* | Credit card expired date for month. E.g.: 02 |
+| mpsyear |  4 Digits | *M* | Credit card expired date for year. E.g.: 2014 |
+| mpscvv | 3 Digits | *M* | Card verification value (CVV) printed at the back of credit card. E.g.: 111 |
+| mpsbankname |  	String, 128 chars | *M* |  Bank issuer card name |
+| mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay. |
+| mpschannel |	an{3..32} |	*M* | credit |
+| mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01** |
+| mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant. |
+| mpsbill_name |	a{1..128} |	*M* |	Buyer name. |
+| mpsbill_email |	ans{1..128} |	*M* |	Buyer email. |
+| mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number. |
+| mpsbill_desc |	an{1..200} |	*M* |	Bill / Description provided by merchant / buyer. |
+| mpscountry |	a{2} |	*O* |	Buyer country. |
+| mpsvcode |	an{32} |*C* | This is the data integrity protection hash string vcode = md5( mpsamount & mpsmerchantid & mpsorderid & verify_key & mpscardnumber & mpsccmonth & mpsyear & mpscvv ) |
+| mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc. |
+| mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default |
+| mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay. |
 
 Appendix A: Data Type Details
 --------------------------------
