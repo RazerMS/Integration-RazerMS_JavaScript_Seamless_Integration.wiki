@@ -85,7 +85,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | ------------- |:-------------:|:-------------:|-------------| 
 | mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay. |
 | mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code. |
-| mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. **Min accepted amount : 1.01** |
+| mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. Integer or up to 2 decimal points numeric value **Min accepted amount : 1.01** |
 | mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant. |
 | mpsbill_name |	a{1..128} |	*M* |	Buyer name. |
 | mpsbill_email |	ans{1..128} |	*M* |	Buyer email. |
