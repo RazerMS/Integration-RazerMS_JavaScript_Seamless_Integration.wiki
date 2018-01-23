@@ -22,6 +22,14 @@ Include below javascript library in your web.
  <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
 ```
 
+**Update: 21/01/2018** - Notes for sandbox account: please use sandbox url (https://sandbox.molpay.com)
+
+```html
+ <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
+ <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+ <script src="https://sandbox.molpay.com/MOLPay/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
+```
+
 Example 1
 ---------
 ![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
@@ -35,11 +43,15 @@ Example 2
 
 View our [demo](http://www.molpay.com/seamless-demo-latest/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.16/seamless-latest.zip).
 
+**Update: 21/01/2018** - Sandbox [demo](https://www.molpay.com/seamless-sb-demo-v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.16/seamless-sb-demo-v3.16.zip)
+
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](http://www.molpay.com/seamless-demo-v3.6/images/seamless-demo-v3.6-withtimer.png)
 
 View our [demo](http://www.molpay.com/seamless-demo-latest/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.16/seamless-latest.zip).
+
+**Update: 21/01/2018** - Sandbox [demo](https://www.molpay.com/seamless-sb-demo-v3.16/index2.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.16/seamless-sb-demo-v3.16.zip)
 
 Usage
 -----
