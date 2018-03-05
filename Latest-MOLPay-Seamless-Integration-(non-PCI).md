@@ -41,7 +41,7 @@ Example 2
 ---------
 ![Seamless Demo Picture](http://www.molpay.com/seamless-demo-v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo](http://www.molpay.com/seamless-demo-latest/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.16/seamless-latest.zip).
+View our [demo](http://www.molpay.com/seamless-demo-latest/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.16/seamless-demo-v3.16(latest).zip).
 
 **Update: 21/01/2018** - Sandbox [demo](https://www.molpay.com/seamless-sb-demo-v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.16/seamless-sb-demo-v3.16.zip)
 
