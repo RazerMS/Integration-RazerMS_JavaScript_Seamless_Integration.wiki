@@ -1,7 +1,7 @@
 Seamless Integration
 =======================================
 
-Latest update: 2018/03/30
+Latest update: 2018/04/03
 
 - Add new Payment Channel: 
    - SafeCharge, Artajasa, RHB-MIGS, BAY_IB
