@@ -4,7 +4,7 @@ Seamless Integration
 Latest update: 2018/04/03
 
 - Add new Payment Channel: 
-   - SafeCharge, Artajasa, RHB-MIGS, BAY_IB
+   - Artajasa, RHB-MIGS, BAY_IB
 
 Important
 --------------------
@@ -259,10 +259,9 @@ Appendix C: Channel details (mpschannel)
 | 130. |  NL_TPB_ATM 				|	Tien Phong Commercial Joint Stock Bank (TienPhongBank) 									|	ATM Online												|	VND, USD
 | 131. |  NL_NAB_ATM 				|	Nam A commercial joint stock bank (NamABank) 											|	ATM Online												|	VND, USD
 | 132. |  NL_SGB_ATM 				|	Sai Gon Bank for Industry and Trade (Saigon Bank) 										|	ATM Online												|	VND, USD
-| 133. |  SafeCharge 				|	Credit Card/ Debit Card 										|	Multi Currency Credit Card											|	AUD, CNY, MYR, SGD, THB, USD
-| 134. |  Artajasa 				|	ATM Transfer via ATM Bersama |	Physical Payment											|	IDR
-| 135. |  RHB-MIGS 				|	Credit Card/ Debit Card 										|	Credit Card											|	MYR
-| 136. |  BAY_IB 				|	Bank of Ayudhya (Krungsri) 										|	Online Banking												|	THB
+| 133. |  Artajasa 				|	ATM Transfer via ATM Bersama |	Physical Payment											|	IDR
+| 134. |  RHB-MIGS 				|	Credit Card/ Debit Card 										|	Credit Card											|	MYR
+| 135. |  BAY_IB 				|	Bank of Ayudhya (Krungsri) 										|	Online Banking												|	THB
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
