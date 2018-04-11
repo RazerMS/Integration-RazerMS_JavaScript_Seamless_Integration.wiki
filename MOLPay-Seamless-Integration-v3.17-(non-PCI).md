@@ -4,7 +4,7 @@ Seamless Integration
 Latest update: 2018/04/03
 
 - Add new Payment Channel: 
-   - Artajasa, RHB-MIGS, BAY_IB
+   - Artajasa, RHB-MIGS, BAY_IB, creditO
 
 Important
 --------------------
@@ -262,6 +262,7 @@ Appendix C: Channel details (mpschannel)
 | 133. |  Artajasa 				|	ATM Transfer via ATM Bersama |	Physical Payment											|	IDR
 | 134. |  RHB-MIGS 				|	Credit Card/ Debit Card 										|	Credit Card											|	MYR
 | 135. |  BAY_IB 				|	Bank of Ayudhya (Krungsri) 										|	Online Banking												|	THB
+| 136. |  creditO|	Credit Card / Debit Card								|	Multi Currency Credit Card | AUD, CNY, SGD, THB, USD, MYR
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
