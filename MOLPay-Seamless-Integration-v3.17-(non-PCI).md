@@ -96,7 +96,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc. |
 | mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default | 
 | mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.|
-|mpstimer | n | *O* | Duration of payment. Value in minutes. Set 0 to disable this feature |
+|mpstimer | n | *O* | Duration of payment. Value in minutes. Set 0 to disable this feature, append this to the pre-hashing vcode string if mpstimer is in used |
 |mpstimerbox | ans | *C* | Element id or class name to show the timer. Mandatory when timer is enable. E.g. #timercounter, .timercounter |
 |mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page. |
 |mpstokenstatus | n[0/1] | *O* | To tokenized the transaction. |
