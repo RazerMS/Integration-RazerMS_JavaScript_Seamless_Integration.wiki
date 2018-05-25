@@ -38,7 +38,7 @@ Example 2
 ---------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.2/images/seamless-demo-v3.2.png)
 
-View our [demo](https://molpay.com/seamless-demo/v3.2/index.html) or [download](https://molpay.com/seamless-demo/v3.2/download/seamless-demo.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.2/index.html) or [download](https://molpay.com/seamless-demo/v3.2/download/seamless-demo-v3.2.zip).
 
 Usage
 -----
