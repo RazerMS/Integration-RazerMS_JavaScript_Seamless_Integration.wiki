@@ -46,9 +46,9 @@ Example 1
 ```
 Example 2
 ---------
-![Seamless Demo Picture](http://www.molpay.com/seamless-demo/images/Seamless-Demo-v3.2.png)
+![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.5/images/seamless-demo-v3.5.png)
 
-View our [demo](http://www.molpay.com/seamless-demo/index.html) or [download](http://www.molpay.com/seamless-demo/download/seamless-demo-v3.3.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.5/index.html) or [download](https://molpay.com/seamless-demo/v3.3/seamless-demo-v3.3.zip).
 
 Usage
 -----
