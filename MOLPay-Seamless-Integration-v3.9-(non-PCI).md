@@ -46,7 +46,7 @@ Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](https://www.molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo](https://molpay.com/seamless-demo/v3.9/index2.html) or [download](http://www.molpay.com/seamless-demo-v3.9/download/seamless-demo-v3.9.zip).
+View our [demo](https://molpay.com/seamless-demo/v3.9/index2.html) or [download](http://www.molpay.com/seamless-demo/v3.9/download/seamless-demo-v3.9.zip).
 
 Usage
 -----
