@@ -194,7 +194,7 @@ Appendix C: Channel details (mpschannel)
 | 65.  |  TH_PB_CASH 				|	Paysbuy CASH 																			|	Physical Payment										|	THB
 | 66.  |  dragonpay 				|	Dragonpay 																				|	Indirect Internet Banking and Physical Payment			|	PHP
 | 67.  |  polipayment 				|	POLi Payment																			|	Indirect Internet Banking								|	AUD
-| 68.  |  UPOP 						|	China Union pay																			|	Indirect Internet Banking and Physical Payment			|	MYR/USD/CNY
+| 68.  |  UPOP 						|	China Union pay																			|	Indirect Internet Banking and Physical Payment			|	MYR, USD, CNY
 | 69.  |  alipay 					|	Alipay.com																				|	Third-party Online Payment Platform						| 	CNY
 | 70.  |  vtcpay-ewallet			|	VTC Pay Channels (E-Wallet) 															|	Online Banking											|	VND, USD
 | 71.  |  vtcpay-bank				|	VTC Pay Channels (Banks)																|	Online Banking											|	VND, USD
