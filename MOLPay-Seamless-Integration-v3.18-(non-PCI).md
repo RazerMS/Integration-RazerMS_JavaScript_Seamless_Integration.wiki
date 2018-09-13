@@ -264,6 +264,7 @@ Appendix C: Channel details (mpschannel)
 | 135. |  BAY_IB 				|	Bank of Ayudhya (Krungsri) 										|	Online Banking												|	THB
 | 136. |  creditO                               |	Credit Card / Debit Card								|	Multi Currency Credit Card              | AUD, CNY, SGD, THB, USD, MYR
 | 137. |  BOOST                                 |	e-Wallet								|	e-Wallet                                | MYR
+| 138.  |  AXS					|	AXS Kiosk 																				|	Physical Payment 										|	SGD
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
