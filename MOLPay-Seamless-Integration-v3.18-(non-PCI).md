@@ -1,11 +1,7 @@
 Seamless Integration
 =======================================
 
-Latest update: 2018/11/30
-- Add new Payment Channel: 
-   - BigC
-
-2018/07/04
+Latest update: 2018/07/04
 - Add new Payment Channel: 
    - BOOST
 
