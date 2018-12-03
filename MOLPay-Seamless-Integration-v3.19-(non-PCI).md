@@ -266,7 +266,7 @@ Appendix C: Channel details (mpschannel)
 | 136. |  creditO                               |	Credit Card / Debit Card								|	Multi Currency Credit Card              | AUD, CNY, SGD, THB, USD, MYR
 | 137. |  BOOST                                 |	e-Wallet								|	e-Wallet                                | MYR
 | 138.  |  AXS					|	AXS Kiosk 																				|	Physical Payment 										|	SGD
-| 139.  |  BigC					|	BigC 																				|	Physical Payment 										|	THB, USD
+| 139.  |  BigC					|	BigC 																				|	Physical Payment 										|	THB
 | 140. |  KTB_IB  				|	Krung Thai Bank 							|	Online Banking												|	THB
 | 141. |  KTB_IB_U  				|	Krung Thai Bank 							|	Online Banking												|	THB
 
