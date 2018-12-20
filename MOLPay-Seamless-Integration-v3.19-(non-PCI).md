@@ -274,9 +274,9 @@ Appendix C: Channel details (mpschannel)
 | 138.  |  AXS					|	AXS Kiosk 																				|	Physical Payment 										|	SGD
 | 139.  |  BigC					|	Big Central 																				|	Physical Payment 										|	THB
 | 140. |  KTB_IB  				|	Krung Thai Bank 							|	Online Banking												|	THB
-| 141. |  KTB_IB_U  				|	Krung Thai Bank 							|	Online Banking (User fee)											|	THB
+| 141. |  KTB_IB_U  				|	Krung Thai Bank 							|	Online Banking (Fee on user)											|	THB
 | 142. |  BBL_IB  				|	Bangkok Bank 							|	Online Banking												|	THB
-| 143. |  BBL_IB_U  				|	Bangkok Bank 							|	Online Banking (User fee)											|	THB
+| 143. |  BBL_IB_U  				|	Bangkok Bank 							|	Online Banking (Fee on user)											|	THB
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
