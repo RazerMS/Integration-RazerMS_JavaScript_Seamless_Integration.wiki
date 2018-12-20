@@ -5,10 +5,10 @@ Latest update: 2018/11/30
 
 - Add new Payment Channel: 
    - BigC
-   - KTB_IB_U (User fee)
+   - KTB_IB_U (Fee on user)
    - KTB_IB
    - BBL_IB
-   - BBL_IB_U (User fee)
+   - BBL_IB_U (Fee on user)
 
 
 
