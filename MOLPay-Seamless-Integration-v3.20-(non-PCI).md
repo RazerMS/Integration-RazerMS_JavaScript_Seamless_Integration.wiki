@@ -273,6 +273,7 @@ Appendix C: Channel details (mpschannel)
 | 141. |  KTB_IB_U  				|	Krung Thai Bank 							|	Online Banking (Fee on user)											|	THB
 | 142. |  BBL_IB  				|	Bangkok Bank 							|	Online Banking												|	THB
 | 143. |  BBL_IB_U  				|	Bangkok Bank 							|	Online Banking (Fee on user)											|	THB
+| 144. |  KBANK_PayPlus				|	Kasikornbank 							|	Online Banking (Fee on user)											|	THB
 
 Data attributes for individual MOLPay seamless
 ----------------------------------------------
