@@ -17,12 +17,12 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support : support@molpay.com**
+**Register your domain by email to our support : support-sa@razer.com**
 
 Include below javascript library in your web.
 
 ```html
- <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
+ <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
  <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/3.20/js/MOLPay_seamless.deco.js"></script>
 ```
@@ -31,7 +31,7 @@ Example 1
 ---------
 ![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
 ```html
-<!-- Button trigger MOLPay Seamless -->
+<!-- Button trigger Razer Merchant Services Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
 ```
 Example 2
@@ -50,11 +50,11 @@ View our [demo](https://www.molpay.com/seamless-demo/v3.20/index2.html) or [down
 Usage
 -----
 
-The MOLPay seamless plugin process your button, via data attributes or JavaScript.
+The Razer Merchant Services seamless plugin process your button, via data attributes or JavaScript.
 
 <h3>Via data attributes</h3>
 
-Activate a MOLPay seamless without writing JavaScript. Set <code>data-toggle="molpayseamless"</code> on a controller element, like a button, along with a <code>data-mpsamount="1.01"</code> to set value.
+Activate a Razer Merchant Services seamless without writing JavaScript. Set <code>data-toggle="molpayseamless"</code> on a controller element, like a button, along with a <code>data-mpsamount="1.01"</code> to set value.
 
 ```html
 <button type="button" data-toggle="molpayseamless">Pay by Maybank2u</button> 
@@ -62,7 +62,7 @@ Activate a MOLPay seamless without writing JavaScript. Set <code>data-toggle="mo
 
 <h3>Via JavaScript</h3>
 
-Call a MOLPay seamless with id <code>myPay</code> with a single line of JavaScript:
+Call a Razer Merchant Services seamless with id <code>myPay</code> with a single line of JavaScript:
 
 ```javascript
 $( document ).ready(function() {
@@ -86,7 +86,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 
 | Name | Data Type (size) | M/O | Description |
 | ------------- |:-------------:|:-------------:|-------------| 
-| mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by MOLPay. |
+| mpsmerchantid |	an{1..32} |	*M*	| Merchant login username provided by Razer Merchant Services. |
 | mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code. |
 | mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. Integer or up to 2 decimal points numeric value. **Min accepted amount : 1.01** |
 | mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant. |
@@ -98,7 +98,9 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string provided by merchant. |
 | mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc. |
 | mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default | 
-| mpsreturnurl |	ans{1..200} |	*O* |	Obsoleted. Used for multiple return URL. All URLs must be registered beforehand with MOLPay.|
+| mpsreturnurl |	ans{1..200} |	*O* |	Used for multiple return URL. All URLs must be registered beforehand with Razer Merchant Services.|
+| mpsnotifyurl |	ans{1..200} |	*O* |	Used for multiple notification URL. All URLs must be registered beforehand with Razer Merchant Services.|
+| mpscallbackurl |	ans{1..200} |	*O* |	Used for multiple callback URL. All URLs must be registered beforehand with Razer Merchant Services.|
 |mpstimer | n | *O* | Duration of payment. Value in minutes. Set 0 to disable this feature, append this to the pre-hashing vcode string if mpstimer is in used |
 |mpstimerbox | ans | *C* | Element id or class name to show the timer. Mandatory when timer is enable. E.g. #timercounter, .timercounter |
 |mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page. |
@@ -174,11 +176,11 @@ Appendix C: Channel details (mpschannel)
 | 42.  |  FPX_B2B_BMMB 				|	FPX B2B Bank Muamalat														|	Online Banking											|	MYR 
 | 43.  |  FPX_M2E					|	FPX Maybank2e 																			|	Online Banking											|	MYR 
 | 44.  |  CIMB-VA 					|	CIMB Bank(Virtual Account) 																|	CIMB Clicks / ATM transfer for CIMB customers only		|	MYR 
-| 45.  |  cash-711 					|	7-Eleven(MOLPay Cash)																	|	Physical Payment										|	MYR 
+| 45.  |  cash-711 					|	7-Eleven(Razer Cash)																	|	Physical Payment										|	MYR 
 | 46.  |  cash-epay 				|	e-pay																					|	Physical Payment										|	MYR 
 | 47.  |  WEBCASH 					|	WEBCASH																					|	WEBCASH													|	MYR 
 | 48.  |  PEXPLUS 					|	PEx+ 																					|	Direct Internet Banking									|	MYR 
-| 49.  |  jompay  					|	MOLPay ATM 																					|	Indirect Internet Banking								|	MYR 
+| 49.  |  jompay  					|	Razer ATM 																					|	Indirect Internet Banking								|	MYR 
 | 50.  |  Cash-Esapay 				|	Cash Esapay 																			|	Physical Payment										|	MYR 
 | 51.  |  credit 					|	Credit Card/ Debit Card 																|	Credit Card												|	MYR 
 | 52.  |  mbbezpay					|	Maybank EZ Pay 																			|	Credit Card												|	MYR 
@@ -275,19 +277,19 @@ Appendix C: Channel details (mpschannel)
 | 143. |  BBL_IB_U  				|	Bangkok Bank 							|	Online Banking (Fee on user)											|	THB
 | 144. |  KBANK_PayPlus				|	Kasikornbank 							|	Online Banking (Fee on user)											|	THB
 
-Data attributes for individual MOLPay seamless
+Data attributes for individual Razer Merchant Services seamless
 ----------------------------------------------
-Options for individual MOLPay seamless can alternatively be specified through the use of data attributes, as explained above.
+Options for individual Razer Merchant Services seamless can alternatively be specified through the use of data attributes, as explained above.
 
 Return Parameters
 -----------------
-- All return parameters are same as described in MOLPay API for merchant. 
+- All return parameters are same as described in Razer Merchant Services API for merchant. 
 - Merchant can use the same return URL script for this seamless integration.
 - Once payment done, existing page will be replaced by the merchant return URL.
 
 Support
 -------
-Merchant Technical Support / Customer Care : support@molpay.com <br>
+Merchant Technical Support / Customer Care : support-sa@razer.com <br>
 Sales/Reseller Enquiry : sales@molpay.com <br>
 Marketing Campaign : marketing@molpay.com <br>
 Channel/Partner Enquiry : channel@molpay.com <br>
