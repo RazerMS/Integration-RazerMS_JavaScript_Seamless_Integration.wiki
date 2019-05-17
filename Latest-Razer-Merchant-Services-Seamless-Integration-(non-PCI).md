@@ -1,7 +1,7 @@
 Seamless Integration
 =======================================
 
-This page will include latest seamless version released by MOLPay Technical.
+This page will include latest seamless version released by Razer Merchant Services Technical.
 
 Important
 --------------------
@@ -12,12 +12,12 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support : support@molpay.com**
+**Register your domain by email to our support : support-sa@razer.com**
 
 Include below javascript library in your web.
 
 ```html
- <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
+ <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
  <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
 ```
@@ -25,7 +25,7 @@ Include below javascript library in your web.
 **Update: 21/01/2018** - Notes for sandbox account: please use sandbox url (https://sandbox.molpay.com)
 
 ```html
- <!-- jQuery (necessary for MOLPay Seamless JavaScript plugins) -->
+ <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
  <script src="https://sandbox.molpay.com/MOLPay/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
 ```
@@ -34,7 +34,7 @@ Example 1
 ---------
 ![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
 ```html
-<!-- Button trigger MOLPay Seamless -->
+<!-- Button trigger Razer Merchant Services Seamless -->
 <button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
 ```
 Example 2
@@ -52,11 +52,11 @@ View our [demo](https://www.molpay.com/seamless-demo-latest/index2.html) or [dow
 Usage
 -----
 
-The MOLPay seamless plugin process your button, via data attributes or JavaScript.
+The Razer Merchant Services seamless plugin process your button, via data attributes or JavaScript.
 
 <h3>Via data attributes</h3>
 
-Activate a MOLPay seamless without writing JavaScript. Set <code>data-toggle="molpayseamless"</code> on a controller element, like a button, along with a <code>data-mpsamount="1.01"</code> to set value.
+Activate a Razer Merchant Services seamless without writing JavaScript. Set <code>data-toggle="molpayseamless"</code> on a controller element, like a button, along with a <code>data-mpsamount="1.01"</code> to set value.
 
 ```html
 <button type="button" data-toggle="molpayseamless">Pay by Maybank2u</button> 
@@ -64,7 +64,7 @@ Activate a MOLPay seamless without writing JavaScript. Set <code>data-toggle="mo
 
 <h3>Via JavaScript</h3>
 
-Call a MOLPay seamless with id <code>myPay</code> with a single line of JavaScript:
+Call a Razer Merchant Services seamless with id <code>myPay</code> with a single line of JavaScript:
 
 ```javascript
 $( document ).ready(function() {
@@ -92,7 +92,7 @@ See: [Channel List Seamless v3.18](https://github.com/MOLPay/Seamless_Integratio
 
 Support
 -------
-Merchant Technical Support / Customer Care : support@molpay.com <br>
+Merchant Technical Support / Customer Care : support-sa@razer.com <br>
 Sales/Reseller Enquiry : sales@molpay.com <br>
 Marketing Campaign : marketing@molpay.com <br>
 Channel/Partner Enquiry : channel@molpay.com <br>
