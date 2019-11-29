@@ -302,7 +302,7 @@ Example:
 Clothes||baby's clothes||TWD200  
   
 For ​**more than one**​ items may use format below:   
-`<Product Category>`**​||**`​<Product Name>`​**;**`​<Product Name>​`**||**`​<Total Amount>`   
+`<Product Category>` **​||** `​<Product Name>`​ **;** `​<Product Name>​` **||** `​<Total Amount>`   
 
 Example:   
 Appliances||HITACHI Refrigerator;SAMSUNG TV||TWD16000   
