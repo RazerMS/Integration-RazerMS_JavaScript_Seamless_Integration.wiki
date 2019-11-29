@@ -288,7 +288,7 @@ Appendix C: Channel details (mpschannel)
 | 148. |  GrabPay				|	GrabPay 							|		e-Wallet											|	MYR
 | 149. |  ESUN_Cash711				|	ESUN Cash-711 							|		Physical Payment											|	TWD
 | 150. |  ESUN_CashFamilyMart				|	ESUN Cash FamilyMart 							|		Physical Payment											|	TWD
-| 151. |  ESUN_ATM				|	ESUN ATM 							|		Physical Payment											|	TWD
+| 151. |  ESUN_ATM				|	ESUN ATM 							|		Virtual Account											|	TWD
 | 152. |  ESUN_CashHiLife				|	ESUN Cash Hi-Life 							|		Physical Payment											|	TWD
 
 
