@@ -1,13 +1,17 @@
 Seamless Integration
 =======================================
 
-Latest update: 2019/10/16
+Latest update: 2019/11/29
 
 - Add new Payment Channel: 
    - RazerPay
    - Maybank QRPay
    - Alipay PreAuth
    - GrabPay
+   - ESUN Cash-711
+   - ESUN Cash FamilyMart
+   - ESUN ATM
+   - ESUN Cash Hi-Life
 
 
 Important
@@ -282,6 +286,28 @@ Appendix C: Channel details (mpschannel)
 | 146. |  MB2U_QRPay-Push		        |	Maybank QRPay 							|		e-Wallet											|	MYR
 | 147. |  Alipay-preAuth				|	Alipay Pre-auth 							|		e-Wallet											|	MYR
 | 148. |  GrabPay				|	GrabPay 							|		e-Wallet											|	MYR
+| 149. |  ESUN_Cash711				|	ESUN Cash-711 							|		Physical Payment											|	TWD
+| 150. |  ESUN_CashFamilyMart				|	ESUN Cash FamilyMart 							|		Physical Payment											|	TWD
+| 151. |  ESUN_ATM				|	ESUN ATM 							|		Physical Payment											|	TWD
+| 152. |  ESUN_CashHiLife				|	ESUN Cash Hi-Life 							|		Physical Payment											|	TWD
+
+
+Appendix D: mpsbill_desc for Taiwan Channels   
+--------------------------------   
+
+For ​**one**​ item can use below format:   
+`<Product Category>`**​||**`​<Product Name>​`**||**`​<Total Amount>`   
+
+Example:   
+Clothes||baby's clothes||TWD200  
+  
+For ​**more than one**​ items may use format below:   
+`<Product Category>`**​||**`​<Product Name>`​**;**`​<Product Name>​`**||**`​<Total Amount>`   
+
+Example:   
+Appliances||HITACHI Refrigerator;SAMSUNG TV||TWD16000   
+Appliances||HITACHI Refrigerator;SAMSUNG TV;Sharp Blender||TWD18000   
+
 
 Data attributes for individual Razer Merchant Services seamless
 ----------------------------------------------
