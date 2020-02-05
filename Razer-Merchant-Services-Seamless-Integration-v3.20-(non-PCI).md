@@ -38,14 +38,14 @@ Example 2
 ---------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6.png)
 
-View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/files/2816022/seamless-demo-v3.20.zip).
+View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
 
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
 
-View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index2.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/files/2816022/seamless-demo-v3.20.zip).
+View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index2.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
 
 Usage
 -----
