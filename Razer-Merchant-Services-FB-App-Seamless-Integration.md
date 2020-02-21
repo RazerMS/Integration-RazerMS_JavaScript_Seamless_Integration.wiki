@@ -1,12 +1,12 @@
 ![Screenshot for FB App Seamless](https://cloud.githubusercontent.com/assets/6263224/6797959/5215cb58-d243-11e4-92d5-a373d55a1e17.jpg)
 
-MOLPay FB App Seamless Integration
+Razer Merchant Services FB App Seamless Integration
 =======================================
 
 Important
 --------------------
 ``
-Please do not geneate your vcode in JS as this will disclose the merchant verify key.
+Please do not generate your vcode in JS as this will disclose the merchant verify key.
 ``
 
 Please refer our example file [FB-App-Seamless](https://github.com/MOLPay/Seamless_Integration/tree/master/FB%20App%20Seamless%20%28example%29)
@@ -18,7 +18,7 @@ Please refer our example file [FB-App-Seamless](https://github.com/MOLPay/Seamle
 Getting started
 ---------------
 
-**Register your domain by email to our support : support@molpay.com**
+**Register your domain by email to our support: suppor-sa@razer.com**
 
 Include below javascript library in your web.
 
@@ -137,10 +137,10 @@ Return Parameters
 
 Support
 -------
-Merchant Technical Support / Customer Care : support@molpay.com <br>
-Sales/Reseller Enquiry : sales@molpay.com <br>
-Marketing Campaign : marketing@molpay.com <br>
-Channel/Partner Enquiry : channel@molpay.com <br>
-Media Contact : media@molpay.com <br>
-R&D and Tech-related Suggestion : technical@molpay.com <br>
-Abuse Reporting : abuse@molpay.com
+Merchant Technical Support / Customer Care : support-sa@razer.com <br>
+Sales/Reseller Enquiry : sales-sa@razer.com <br>
+Marketing Campaign : marketing-sa@razer.com <br>
+Channel/Partner Enquiry : channel-sa@razer.com <br>
+Media Contact : media-sa@razer.com <br>
+R&D and Tech-related Suggestion : technical-sa@razer.com <br>
+Abuse Reporting : abuse-sa@razer.com
