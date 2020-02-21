@@ -50,7 +50,7 @@ Please do not generate your vcode in JS as this will disclose the merchant verif
 Getting started
 ---------------
 
-**Register your domain by email to our support : support@molpay.com**
+**Register your domain by email to our support : support-sa@razer.com**
 
 Include below javascript library in your web.
 
