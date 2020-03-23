@@ -42,14 +42,14 @@ Example 1
 ```
 Example 2
 ---------
-![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6.png)
+![image](https://user-images.githubusercontent.com/19460508/77296052-ef0a4f00-6d21-11ea-9af4-6072338bdee6.png)
 
 View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
 
 
 Example 3 (Payment Timer Enable)
 --------------------------------
-![Seamless Demo Picture](https://molpay.com/seamless-demo/v3.6/images/seamless-demo-v3.6-withtimer.png)
+![image](https://user-images.githubusercontent.com/19460508/77296058-f3366c80-6d21-11ea-897c-e52c619d3633.png)
 
 View our [demo(production)](https://www.molpay.com/seamless-demo/v3.20/index2.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/files/4158517/seamless-demo-v3.20.zip).
 
