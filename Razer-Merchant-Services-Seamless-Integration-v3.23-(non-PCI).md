@@ -282,7 +282,7 @@ Appendix C: Channel details (mpschannel)
 | 151. |  ESUN_CashFamilyMart				|	ESUN Cash FamilyMart 							|		Physical Payment											|	TWD
 | 152. |  ESUN_ATM				|	ESUN ATM 							|		Virtual Account											|	TWD
 | 153. |  ESUN_CashHiLife				|	ESUN Cash Hi-Life 							|		Physical Payment											|	TWD
-
+| 154.  |  credit7 					|	Credit Card/ Debit Card 																|	Multi Currency Credit Card 								|	Multi Currency
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
