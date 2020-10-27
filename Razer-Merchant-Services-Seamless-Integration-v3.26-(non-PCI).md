@@ -22,7 +22,7 @@ Include below javascript library in your web.
 ```html
  <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/RMS/API/seamless/3.27/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://www.onlinepayment.com.my/RMS/API/seamless/3.26/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
