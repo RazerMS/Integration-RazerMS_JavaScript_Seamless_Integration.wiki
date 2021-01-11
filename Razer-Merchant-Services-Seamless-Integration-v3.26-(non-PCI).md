@@ -282,7 +282,12 @@ Appendix C: Channel details (mpschannel)
 | 150. |  ESUN_CashFamilyMart				|	ESUN Cash FamilyMart 							|		Physical Payment											|	TWD
 | 151. |  ESUN_ATM				|	ESUN ATM 							|		Virtual Account											|	TWD
 | 152. |  ESUN_CashHiLife				|	ESUN Cash Hi-Life 							|		Physical Payment											|	TWD
-| 153.  |  Cash-TH					|	Big Central & Tesco Lotus 																				|	Physical Payment 										|	THB
+| 153.  |  Cash-TH					|	Big Central & Tesco Lotus 																				|	Physical Payment 										|	THB    
+| 154.  |  FPX_B2B_ABBM | FPX B2B AffinMax | Online Banking | MYR     
+| 155.  |  FPX_B2B_CITIBANK   | FPX B2B CITIBANK | Online Banking | MYR  
+| 156.  |  FPX_B2B_BKRM   | FPX B2B i-bizRAKYAT | Online Banking | MYR  
+| 157.  |  FPX_B2B_PBBE   | FPX B2B Public Bank Enterprise | Online Banking | MYR  
+| 158.  |  FPX_B2B_UOBR   | FPX B2B UOB Regional | Online Banking | MYR  
 
 
 Appendix D: mpsbill_desc for Taiwan Channels   
