@@ -39,12 +39,16 @@ Example 1
 ```
 Example 2
 ---------
+New input UI for card payment is available from `latest` version or version `3.28` and above.  
+
 ![image](https://user-images.githubusercontent.com/19460508/123080427-7b3c8200-d44f-11eb-9d99-3cbfe34d828d.png)
 
 View our [demo(production)](https://www.molpay.com/seamless-demo-latest/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.17/seamless-demo-v3.17(latest).zip).
 
 Example 3 (Payment Timer Enable)
 --------------------------------
+New input UI for card payment is available from `latest` version or version `3.28` and above.  
+
 ![image](https://user-images.githubusercontent.com/19460508/123081360-73311200-d450-11eb-896e-730e4ec5e6ce.png)
 
 View our [demo(production)](https://www.molpay.com/seamless-demo-latest/index2.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.17/seamless-demo-v3.17(latest).zip).
