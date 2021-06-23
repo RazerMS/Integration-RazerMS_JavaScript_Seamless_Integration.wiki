@@ -39,7 +39,7 @@ Example 1
 ```
 Example 2
 ---------
-![image](https://user-images.githubusercontent.com/19460508/77296052-ef0a4f00-6d21-11ea-9af4-6072338bdee6.png)
+![image](https://user-images.githubusercontent.com/19460508/123080427-7b3c8200-d44f-11eb-9d99-3cbfe34d828d.png)
 
 View our [demo(production)](https://www.molpay.com/seamless-demo-latest/index.html), [demo(sandbox)](https://molpay.com/seamless-sb/v3.16/index.html) or [download](https://github.com/MOLPay/Seamless_Integration/raw/seamless3.17/seamless-demo-v3.17(latest).zip).
 
