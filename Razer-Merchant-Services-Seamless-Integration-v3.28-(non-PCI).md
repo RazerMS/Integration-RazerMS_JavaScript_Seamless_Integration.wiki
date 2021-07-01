@@ -294,11 +294,17 @@ Appendix C: Channel details (mpschannel)
 | 160.  |  FPX_B2B_AGROBANK   | FPX B2B AGROBANK | Online Banking | MYR 
 | 161.  |  ShopeePay | ShopeePay | e-Wallet | MYR 
 | 162.  |  Rely-PW   | Rely | Buy Now Pay Later | MYR, SGD 
-| 159.  |  FPX_AGROBANK   | FPX AGROBANK | Online Banking | MYR 
-| 159.  |  FPX_AGROBANK   | FPX AGROBANK | Online Banking | MYR 
-| 159.  |  FPX_AGROBANK   | FPX AGROBANK | Online Banking | MYR 
-enetsD_DBS, enetsD_UOB, enetsD_CITIBank, enetsD_OCBC, enetsD_SCB, PN_BT_BPI, PN_BT_UBP, PN_GCASH, PN_COINS, PN_GRABPAY
-| 163.  |  Crypto_tripleA   | Crypto_tripleA | e-Wallet | AWG,AUD,BSD,BHD,BBD,BYR,BZD,BRL,BIF,CAD,KYD,CNY,HRK,CZK,DKK,DOP,XCD,EUR,GYD,HKD,HUF,INR,ILS,JMD,JPY,KWD,LTL,MYR,MXN,ANG,NZD,NOK,OMR,PLN,GBP,RON,RUB,SAR,RSD,SGD,ZAR,KRW,SRD,SEK,CHF,TWD,TTD,THB,TRY,AED,USD
+| 163.  |  enetsD_DBS   | eNETS Debit DBS Bank | Online Banking | SGD
+| 164.  |  enetsD_UOB   | eNETS Debit United Oversea Bank | Online Banking | SGD
+| 165.  |  enetsD_CITIBank   | eNETS Debit CITI Bank | Online Banking | SGD
+| 166.  |  enetsD_OCBC | eNETS Debit OCBC Bank | Online Banking | SGD
+| 167.  |  enetsD_SCB | eNETS Debit SCB Bank | Online Banking | SGD
+| 168.  |  PN_BT_BPI | Bank of the Philippine Islands Via Paynamics | Online Banking | PHP
+| 169.  |  PN_BT_UBP | Union Bank of the Philippines Via Paynamics | Online Banking | PHP
+| 170.  |  PN_GCASH | GCash Via Paynamics | e-Wallet | PHP
+| 171.  |  PN_COINS| Coins PH Philippines Via Paynamics | e-Wallet | PHP
+| 172.  |  PN_GRABPAY | GrabPay Philippines Via Paynamics | e-Wallet | PHP
+| 173.  |  Crypto_tripleA   | Crypto_tripleA | e-Wallet | AWG,AUD,BSD,BHD,BBD,BYR,BZD,BRL,BIF,CAD,KYD,CNY,HRK,CZK,DKK,DOP,XCD,EUR,GYD,HKD,HUF,INR,ILS,JMD,JPY,KWD,LTL,MYR,MXN,ANG,NZD,NOK,OMR,PLN,GBP,RON,RUB,SAR,RSD,SGD,ZAR,KRW,SRD,SEK,CHF,TWD,TTD,THB,TRY,AED,USD
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
