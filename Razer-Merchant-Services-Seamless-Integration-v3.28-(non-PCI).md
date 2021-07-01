@@ -4,7 +4,7 @@ Seamless Integration
 Latest update: 2021/07/01
 
 - Add new Payment Channel: 
-   - Rely-PW, enetsD_DBS, enetsD_UOB, enetsD_CITIBank, enetsD_OCBC, enetsD_SCB, PN_BT_BPI, PN_BT_UBP, PN_GCASH, PN_COINS, PN_GRABPAY, HSBC-MIGS-PW, SCB-MIGS-PW, AMBANK-eBPG-PW, Crypto_tripleA
+   - Rely-PW, enetsD_DBS, enetsD_UOB, enetsD_CITIBank, enetsD_OCBC, enetsD_SCB, PN_BT_BPI, PN_BT_UBP, PN_GCASH, PN_COINS, PN_GRABPAY, Crypto_tripleA
 
 Important
 --------------------
@@ -304,7 +304,7 @@ Appendix C: Channel details (mpschannel)
 | 170.  |  PN_GCASH | GCash Via Paynamics | e-Wallet | PHP
 | 171.  |  PN_COINS| Coins PH Philippines Via Paynamics | e-Wallet | PHP
 | 172.  |  PN_GRABPAY | GrabPay Philippines Via Paynamics | e-Wallet | PHP
-| 173.  |  Crypto_tripleA   | Crypto_tripleA | e-Wallet | AWG,AUD,BSD,BHD,BBD,BYR,BZD,BRL,BIF,CAD,KYD,CNY,HRK,CZK,DKK,DOP,XCD,EUR,GYD,HKD,HUF,INR,ILS,JMD,JPY,KWD,LTL,MYR,MXN,ANG,NZD,NOK,OMR,PLN,GBP,RON,RUB,SAR,RSD,SGD,ZAR,KRW,SRD,SEK,CHF,TWD,TTD,THB,TRY,AED,USD
+| 173.  |  Crypto_tripleA   | Crypto_tripleA | e-Wallet | AWG, AUD, BSD, BHD, BBD, BYR, BZD, BRL, BIF, CAD, KYD, CNY, HRK, CZK, DKK, DOP, XCD, EUR, GYD, HKD, HUF, INR, ILS, JMD, JPY, KWD, LTL, MYR, MXN, ANG, NZD, NOK, OMR, PLN, GBP, RON, RUB, SAR, RSD, SGD, ZAR, KRW, SRD, SEK, CHF, TWD, TTD, THB, TRY, AED, USD
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
