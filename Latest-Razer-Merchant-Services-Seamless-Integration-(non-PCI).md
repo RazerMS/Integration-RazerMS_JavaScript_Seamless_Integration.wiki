@@ -88,11 +88,11 @@ $( document ).ready(function() {
 
 <h3>Options</h3>
 
-See: [Options Seamless v3.20](https://github.com/MOLPay/Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.20-(non-PCI)#options)
+See: [Options Seamless v3.29](https://github.com/MOLPay/Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.29-(non-PCI)#options)
 
 <h3>Channel List</h3>
 
-See: [Channel List Seamless v3.20](https://github.com/MOLPay/Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.20-(non-PCI)#appendix-c-channel-details-mpschannel)
+See: [Channel List Seamless v3.29](https://github.com/MOLPay/Seamless_Integration/wiki/Razer-Merchant-Services-Seamless-Integration-v3.29-(non-PCI)#appendix-c-channel-details-mpschannel)
 
 Support
 -------
