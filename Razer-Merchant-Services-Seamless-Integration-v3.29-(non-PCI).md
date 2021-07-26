@@ -306,6 +306,7 @@ Appendix C: Channel details (mpschannel)
 | 172.  |  PN_GRABPAY | GrabPay Philippines Via Paynamics | e-Wallet | PHP
 | 173.  |  Crypto_tripleA   | Crypto_tripleA | e-Wallet | AWG, AUD, BSD, BHD, BBD, BYR, BZD, BRL, BIF, CAD, KYD, CNY, HRK, CZK, DKK, DOP, XCD, EUR, GYD, HKD, HUF, INR, ILS, JMD, JPY, KWD, LTL, MYR, MXN, ANG, NZD, NOK, OMR, PLN, GBP, RON, RUB, SAR, RSD, SGD, ZAR, KRW, SRD, SEK, CHF, TWD, TTD, THB, TRY, AED, USD
 | 174.  |  credit18 | Credit Card/ Debit Card |	Credit | MYR
+| 175.  |  PayNow | PayNow QR |	e-Wallet | SGD
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
