@@ -1,10 +1,10 @@
 Seamless Integration
 =======================================
 
-Latest update: 2021/07/01
+Latest update: 2021/07/26
 
 - Add new Payment Channel: 
-   - Rely-PW, enetsD_DBS, enetsD_UOB, enetsD_CITIBank, enetsD_OCBC, enetsD_SCB, PN_BT_BPI, PN_BT_UBP, PN_GCASH, PN_COINS, PN_GRABPAY, Crypto_tripleA
+   - PayNow
 
 Important
 --------------------
