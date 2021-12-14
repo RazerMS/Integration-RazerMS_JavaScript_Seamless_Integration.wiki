@@ -1,10 +1,10 @@
 Seamless Integration
 =======================================
 
-Latest update: 2021/08/09
+Latest update: 2021/12/14
 
 - Add new Payment Channel: 
-   - RPP_DuitNowQR
+   - Alipay+
 
 Important
 --------------------
@@ -308,6 +308,7 @@ Appendix C: Channel details (mpschannel)
 | 174.  |  credit18 | Credit Card/ Debit Card |	Credit | MYR
 | 175.  |  PayNow | PayNow QR |	Online Banking / e-Wallet | SGD
 | 176.  |  RPP_DuitNowQR | DuitNow QR |	Online Banking / e-Wallet | MYR
+| 177.  |  AlipayPlus | Alipay+ | e-Wallet | MYR
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
