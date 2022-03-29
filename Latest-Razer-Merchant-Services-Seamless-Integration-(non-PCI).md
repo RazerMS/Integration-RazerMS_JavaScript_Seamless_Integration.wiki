@@ -96,6 +96,11 @@ See: [Channel List Seamless v3.28](https://github.com/MOLPay/Seamless_Integratio
 
 Revision History
 ----------------
+Update 2022/03/29
+- Seamless Integration v3.28(non-PCI)
+
+	- Add new Payment Channel: LinePay
+
 Update 2021/12/14
 - Seamless Integration v3.28(non-PCI)
 
