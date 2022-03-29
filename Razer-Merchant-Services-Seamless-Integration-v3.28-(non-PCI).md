@@ -1,10 +1,12 @@
 Seamless Integration
 =======================================
 
-Latest update: 2021/12/14
+Latest update: 2022/03/29
 
 - Add new Payment Channel: 
    - Alipay+
+   - LinePay
+
 
 Important
 --------------------
@@ -309,6 +311,7 @@ Appendix C: Channel details (mpschannel)
 | 175.  |  PayNow | PayNow QR |	Online Banking / e-Wallet | SGD
 | 176.  |  RPP_DuitNowQR | DuitNow QR |	Online Banking / e-Wallet | MYR
 | 177.  |  AlipayPlus | Alipay+ | e-Wallet | MYR
+| 178.  |  LinePay | LinePay | e-Wallet | THB
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
