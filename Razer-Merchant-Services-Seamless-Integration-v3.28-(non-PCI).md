@@ -312,6 +312,7 @@ Appendix C: Channel details (mpschannel)
 | 176.  |  RPP_DuitNowQR | DuitNow QR |	Online Banking / e-Wallet | MYR
 | 177.  |  AlipayPlus | Alipay+ | e-Wallet | MYR
 | 178.  |  LinePay | LinePay | e-Wallet | THB
+| 179.  |  creditAN| Credit Card/ Debit Card |	Credit | MYR
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
