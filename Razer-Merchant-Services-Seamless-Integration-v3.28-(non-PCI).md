@@ -299,21 +299,20 @@ Appendix C: Channel details (mpschannel)
 | 162.  |  Rely-PW   | Rely | Buy Now Pay Later | MYR, SGD 
 | 163.  |  enetsD_DBS   | eNETS Debit DBS Bank | Online Banking | SGD
 | 164.  |  enetsD_UOB   | eNETS Debit United Oversea Bank | Online Banking | SGD
-| 165.  |  enetsD_CITIBank   | eNETS Debit CITI Bank | Online Banking | SGD
-| 166.  |  enetsD_OCBC | eNETS Debit OCBC Bank | Online Banking | SGD
-| 167.  |  enetsD_SCB | eNETS Debit SCB Bank | Online Banking | SGD
-| 168.  |  PN_BT_BPI | Bank of the Philippine Islands Via Paynamics | Online Banking | PHP
-| 169.  |  PN_BT_UBP | Union Bank of the Philippines Via Paynamics | Online Banking | PHP
-| 170.  |  PN_GCASH | GCash Via Paynamics | e-Wallet | PHP
-| 171.  |  PN_COINS| Coins PH Philippines Via Paynamics | e-Wallet | PHP
-| 172.  |  PN_GRABPAY | GrabPay Philippines Via Paynamics | e-Wallet | PHP
-| 173.  |  Crypto_tripleA   | Crypto_tripleA | e-Wallet | AWG, AUD, BSD, BHD, BBD, BYR, BZD, BRL, BIF, CAD, KYD, CNY, HRK, CZK, DKK, DOP, XCD, EUR, GYD, HKD, HUF, INR, ILS, JMD, JPY, KWD, LTL, MYR, MXN, ANG, NZD, NOK, OMR, PLN, GBP, RON, RUB, SAR, RSD, SGD, ZAR, KRW, SRD, SEK, CHF, TWD, TTD, THB, TRY, AED, USD
-| 174.  |  credit18 | Credit Card/ Debit Card |	Credit | MYR
-| 175.  |  PayNow | PayNow QR |	Online Banking / e-Wallet | SGD
-| 176.  |  RPP_DuitNowQR | DuitNow QR |	Online Banking / e-Wallet | MYR
-| 177.  |  AlipayPlus | Alipay+ | e-Wallet | MYR
-| 178.  |  LinePay | LinePay | e-Wallet | THB
-| 179.  |  creditAN| Credit Card/ Debit Card |	Credit | MYR
+| 165.  |  enetsD_OCBC | eNETS Debit OCBC Bank | Online Banking | SGD
+| 166.  |  enetsD_SCB | eNETS Debit SCB Bank | Online Banking | SGD
+| 167.  |  PN_BT_BPI | Bank of the Philippine Islands Via Paynamics | Online Banking | PHP
+| 168.  |  PN_BT_UBP | Union Bank of the Philippines Via Paynamics | Online Banking | PHP
+| 169.  |  PN_GCASH | GCash Via Paynamics | e-Wallet | PHP
+| 170.  |  PN_COINS| Coins PH Philippines Via Paynamics | e-Wallet | PHP
+| 171.  |  PN_GRABPAY | GrabPay Philippines Via Paynamics | e-Wallet | PHP
+| 172.  |  Crypto_tripleA   | Crypto_tripleA | e-Wallet | AWG, AUD, BSD, BHD, BBD, BYR, BZD, BRL, BIF, CAD, KYD, CNY, HRK, CZK, DKK, DOP, XCD, EUR, GYD, HKD, HUF, INR, ILS, JMD, JPY, KWD, LTL, MYR, MXN, ANG, NZD, NOK, OMR, PLN, GBP, RON, RUB, SAR, RSD, SGD, ZAR, KRW, SRD, SEK, CHF, TWD, TTD, THB, TRY, AED, USD
+| 173.  |  credit18 | Credit Card/ Debit Card |	Credit | MYR
+| 174.  |  PayNow | PayNow QR |	Online Banking / e-Wallet | SGD
+| 175.  |  RPP_DuitNowQR | DuitNow QR |	Online Banking / e-Wallet | MYR
+| 176.  |  AlipayPlus | Alipay+ | e-Wallet | MYR
+| 177.  |  LinePay | LinePay | e-Wallet | THB
+| 178.  |  creditAN| Credit Card/ Debit Card |	Credit | MYR
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
