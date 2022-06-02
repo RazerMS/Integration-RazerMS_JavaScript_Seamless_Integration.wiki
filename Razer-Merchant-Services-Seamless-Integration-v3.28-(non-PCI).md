@@ -313,7 +313,7 @@ Appendix C: Channel details (mpschannel)
 | 176.  |  AlipayPlus | Alipay+ | e-Wallet | MYR
 | 177.  |  LinePay | LinePay | e-Wallet | THB
 | 178.  |  creditAN| Credit Card/ Debit Card |	Credit | MYR
-| 179.  |  GCash| GCash | ewallet | PHP
+| 179.  |  GCash| GCash | e-wallet | PHP
 | 180.  |  Atome| Atome | BNPL | MYR, SGD, THB, PHP
 
 Appendix D: mpsbill_desc for Taiwan Channels   
