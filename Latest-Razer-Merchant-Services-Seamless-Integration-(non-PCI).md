@@ -19,7 +19,7 @@ Include below javascript library in your web.
 ```html
  <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://www.onlinepayment.com.my/MOLPay/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://pay.merchant.razer.com/RMS/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
 ```
 
 **Update: 21/01/2018** - Notes for sandbox account: please use sandbox url (https://sandbox.merchant.razer.com)
@@ -27,7 +27,7 @@ Include below javascript library in your web.
 ```html
  <!-- jQuery (necessary for Razer Merchant Services Seamless JavaScript plugins) -->
  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
- <script src="https://sandbox.merchant.razer.com/MOLPay/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
+ <script src="https://sandbox.merchant.razer.com/RMS/API/seamless/latest/js/MOLPay_seamless.deco.js"></script>
 ```
 
 Example 1
