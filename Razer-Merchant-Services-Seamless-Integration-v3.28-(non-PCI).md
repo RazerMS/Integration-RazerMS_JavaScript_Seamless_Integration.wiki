@@ -111,6 +111,9 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpsextra |	a{8..65535} |	*O* | Format: <br/>NumOfMer#merA : amtA &#124; merB : amtB &#124; merC : amtC (without space) E.g:3#samsung:30.10&#124;doorstep:120.00&#124;senQ:15.99 |
 |mpsplitinfo |	ans |	*O* | Used for “Alipay Split Payment”. Values with pipe ( **&#124;** ) as data  delimiter and comma ( **&#44;** ) as recipient separator as the format shown below without ‘**&#60;**’ and ‘**&#62;**’ &#58;&#45; <br/> &#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62;&#44;<br/>&#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62; |
 |mpsinstallmonth | n | *C* | Total month of installment. Mandatory for installment payment. E.g: 0, 3, 6, 12, 24 |
+|mpsis_DDA| n{1}  | *C* | Indicator for DirectDebit e-Mandate transaction. <br/> Valid values are:- <br/> 0 : Normal transaction (default) <br/> 1 : DirectDebit enrollment transaction (e-Mandate or DDA) <br/> 2 : DirectDebit modification transaction (e-Mandate or DDA) <br/> 3 : DirectDebit termination transaction (e-Mandate or DDA) <br/> Token upon successful enrollment is expected to be available on next working day, usually after 1000HRS via Callback URL.Please send in the maximum authorized amount for future debit instruction during enrollment via TxnAmount|
+|mpsbuyerid_number| an{20}  | *C* | Buyer ID number (i.e. NRIC/Passport number) without special character. Please send together with BuyerIDType. Mandatory for DirectDebit e-Mandate (DDA or the enrollment transaction) |
+|mpsbuyerid_type| n{1}  | *C* |ID identifier type of a buyer (i.e. NRIC/Passport No) or organization. Mandatory for DirectDebit e-Mandate (DDA or the enrollment transaction).<br/> Valid values are:- <br/> 1 : New IC Number <br/> 2 : Old IC Number <br/> 3 : Passport Number <br/> 4 : Business Registration|
 
 Appendix A: Data Type Details
 --------------------------------
@@ -315,7 +318,7 @@ Appendix C: Channel details (mpschannel)
 | 178.  |  creditAN| Credit Card/ Debit Card |	Credit | MYR
 | 179.  |  GCash| GCash | e-Wallet | PHP
 | 180.  |  Atome| Atome | Buy Now Pay Later | MYR, SGD, THB, PHP
-| 181.  |  FPX_EMANDATE_ABB | FPX EMANDATE |  Online Banking | MYR
+| 181.  |  FPX_EMANDATE_ABB | FPX e-Mandate |  DirectDebit e-Mandate  | MYR
 
 
 Appendix D: mpsbill_desc for Taiwan Channels   
