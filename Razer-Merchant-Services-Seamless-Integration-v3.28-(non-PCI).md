@@ -315,7 +315,7 @@ Appendix C: Channel details (mpschannel)
 | 178.  |  creditAN| Credit Card/ Debit Card |	Credit | MYR
 | 179.  |  GCash| GCash | e-Wallet | PHP
 | 180.  |  Atome| Atome | Buy Now Pay Later | MYR, SGD, THB, PHP
-
+| 181.  |  FPX_EMANDATE_ABB | FPX EMANDATE |  Online Banking | MYR
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
 
