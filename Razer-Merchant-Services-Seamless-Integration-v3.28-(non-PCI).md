@@ -38,14 +38,14 @@ Example 2
 ---------
 ![image](https://user-images.githubusercontent.com/19460508/123080427-7b3c8200-d44f-11eb-9d99-3cbfe34d828d.png)
 
-[Download](https://github.com/MOLPay/Seamless_Integration/files/4158517/seamless-demo-v3.20.zip) our Demo version.
+[Download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118681/seamless-demo-v3.28.zip) our Demo version.
 
 
 Example 3 (Payment Timer Enable)
 --------------------------------
 ![image](https://user-images.githubusercontent.com/19460508/123081360-73311200-d450-11eb-896e-730e4ec5e6ce.png)
 
-[Download](https://github.com/MOLPay/Seamless_Integration/files/4158517/seamless-demo-v3.20.zip) our Demo version.
+[Download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118681/seamless-demo-v3.28.zip) our Demo version.
 
 Usage
 -----
