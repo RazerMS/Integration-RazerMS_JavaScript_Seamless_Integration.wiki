@@ -41,7 +41,7 @@ Example 2
 ---------
 New input UI for card payment is available from `latest` version or version `3.28` and above.  
 
-![image](https://user-images.githubusercontent.com/19460508/179174739-96248033-8706-45e6-b30e-88f78d830fea.png)
+![image](https://user-images.githubusercontent.com/19460508/179176144-5a2473ef-be85-46a7-b6da-2f64c12bc7f2.png)
 
 [Download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) our Demo version.
 
@@ -49,7 +49,7 @@ Example 3 (Payment Timer Enable)
 --------------------------------
 New input UI for card payment is available from `latest` version or version `3.28` and above.  
 
-![image](https://user-images.githubusercontent.com/19460508/179174775-67efc236-b62f-409b-83bd-21983fbd6bf7.png)
+![image](https://user-images.githubusercontent.com/19460508/179176182-afbcec23-d0fd-419b-9ebc-3d228f54bdd7.png)
 
 [Download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) our Demo version.
 
