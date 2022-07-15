@@ -51,7 +51,7 @@ New input UI for card payment is available from `latest` version or version `3.2
 
 ![image](https://user-images.githubusercontent.com/19460508/179174775-67efc236-b62f-409b-83bd-21983fbd6bf7.png)
 
-[Download](https://user-images.githubusercontent.com/19460508/179174775-67efc236-b62f-409b-83bd-21983fbd6bf7.png) our Demo version.
+[Download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) our Demo version.
 
 Usage
 -----
