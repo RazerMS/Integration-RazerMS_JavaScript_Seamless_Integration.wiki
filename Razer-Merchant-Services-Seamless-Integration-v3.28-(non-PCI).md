@@ -36,16 +36,16 @@ Example 1
 ```
 Example 2
 ---------
-![image](https://user-images.githubusercontent.com/19460508/123080427-7b3c8200-d44f-11eb-9d99-3cbfe34d828d.png)
+![image](https://user-images.githubusercontent.com/19460508/179176144-5a2473ef-be85-46a7-b6da-2f64c12bc7f2.png)
 
-[Download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118681/seamless-demo-v3.28.zip) our Demo version.
+[Download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) our Demo version.
 
 
 Example 3 (Payment Timer Enable)
 --------------------------------
-![image](https://user-images.githubusercontent.com/19460508/123081360-73311200-d450-11eb-896e-730e4ec5e6ce.png)
+![image](https://user-images.githubusercontent.com/19460508/179176182-afbcec23-d0fd-419b-9ebc-3d228f54bdd7.png)
 
-[Download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118681/seamless-demo-v3.28.zip) our Demo version.
+[Download](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) our Demo version.
 
 Usage
 -----
