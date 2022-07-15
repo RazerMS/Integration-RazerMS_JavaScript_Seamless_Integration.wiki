@@ -49,7 +49,7 @@ Example 3 (Payment Timer Enable)
 --------------------------------
 New input UI for card payment is available from `latest` version or version `3.28` and above.  
 
-![image](https://user-images.githubusercontent.com/19460508/123081360-73311200-d450-11eb-896e-730e4ec5e6ce.png)
+![image](https://user-images.githubusercontent.com/19460508/179174775-67efc236-b62f-409b-83bd-21983fbd6bf7.png)
 
 [Download](https://user-images.githubusercontent.com/19460508/179174775-67efc236-b62f-409b-83bd-21983fbd6bf7.png) our Demo version.
 
