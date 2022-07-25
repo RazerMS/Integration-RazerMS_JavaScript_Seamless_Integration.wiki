@@ -1,9 +1,10 @@
 Seamless Integration
 =======================================
 
-Latest update: 2022/03/29
+Latest update: 2022/07/25
 
 - Add new Payment Channel: 
+   - Credit20
    - Alipay+
    - LinePay
 
@@ -320,7 +321,7 @@ Appendix C: Channel details (mpschannel)
 | 180.  |  Atome| Atome | Buy Now Pay Later | MYR, SGD, THB, PHP
 | 181.  |  FPX_EMANDATE_ABB | FPX e-Mandate |  DirectDebit e-Mandate  | MYR
 | 182.  |  pace | pace |  Buy Now Pay Later  | MYR, SGD
-
+| 183.  |  credit20 | Credit Card/ Debit Card |  Credit  | Multi Currency
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
