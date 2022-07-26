@@ -1,10 +1,10 @@
 Seamless Integration
 =======================================
 
-Latest update: 2022/07/25
+Latest update: 2022/07/26
 
 - Add new Payment Channel: 
-   - Credit20
+   - CreditAI
    - Alipay+
    - LinePay
 
