@@ -322,6 +322,9 @@ Appendix C: Channel details (mpschannel)
 | 181.  |  FPX_EMANDATE_ABB | FPX e-Mandate |  DirectDebit e-Mandate  | MYR
 | 182.  |  pace | pace |  Buy Now Pay Later  | MYR, SGD
 | 183.  |  creditAI | Credit Card/ Debit Card |  Credit  | Multi Currency
+| 184.  |  9PAY_EWALLET| 9PAY |  e-Wallet| VND
+| 185.  |  9PAY_DEBITCARD | Debit Card via 9PAY |  ATM Online | VND
+| 186.  |  9PAY_BANKTRANSFER | Bank Transfer via 9PAY |   Online Banking | VND
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
