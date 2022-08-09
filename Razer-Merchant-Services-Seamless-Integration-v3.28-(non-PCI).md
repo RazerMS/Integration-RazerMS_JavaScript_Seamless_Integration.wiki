@@ -355,7 +355,7 @@ Return Parameters
 
 Enabling Apple Pay
 ------------------
-Do reach out to our support (**support-sa@razer.com**) for more details to enable Apple Pay 
+Do reach out to our support for more details to enable Apple Pay 
 
 Support
 -------
