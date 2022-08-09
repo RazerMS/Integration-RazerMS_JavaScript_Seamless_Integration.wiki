@@ -354,7 +354,7 @@ Return Parameters
 - Once payment done, existing page will be replaced by the merchant return URL.
 
 Enabling Apple Pay
------------------
+------------------
 Do reach out to our support to for more details to enable Apple Pay 
 
 Support
