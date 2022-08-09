@@ -353,6 +353,10 @@ Return Parameters
 - Merchant can use the same return URL script for this seamless integration.
 - Once payment done, existing page will be replaced by the merchant return URL.
 
+Enabling Apple Pay
+-----------------
+Do reach out to our support to for more details to enable Apple Pay 
+
 Support
 -------
 Merchant Technical Support / Customer Care : support-sa@razer.com <br>
