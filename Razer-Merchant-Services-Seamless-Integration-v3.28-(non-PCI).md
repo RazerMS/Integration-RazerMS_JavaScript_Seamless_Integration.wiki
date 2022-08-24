@@ -361,7 +361,7 @@ Return Parameters
 
 Enabling Apple Pay
 ------------------
-For more details. Click on this[link](https://github.com/RazerMS/Apple-Pay-for-Malaysia-and-Singapore-RazerMS) to find our more how to enable Apple Pay with us.
+For more details. Click on this [link](https://github.com/RazerMS/Apple-Pay-for-Malaysia-and-Singapore-RazerMS) to find our more on how to enable Apple Pay with us.
 
 Support
 -------
