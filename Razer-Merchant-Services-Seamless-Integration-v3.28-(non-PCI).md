@@ -1,7 +1,12 @@
 Seamless Integration
 =======================================
 
-Latest update: 2022/07/26
+Latest  update: 2022/08/24
+
+- Add new Payment Channel:
+   - Maya e-Wallet
+
+update: 2022/07/26
 
 - Add new Payment Channel: 
    - CreditAI
@@ -325,6 +330,7 @@ Appendix C: Channel details (mpschannel)
 | 184.  |  9PAY_EWALLET| 9PAY |  e-Wallet| VND
 | 185.  |  9PAY_DEBITCARD | Debit Card via 9PAY |  ATM Online | VND
 | 186.  |  9PAY_BANKTRANSFER | Bank Transfer via 9PAY |   Online Banking | VND
+| 187.  |  PayMaya-eWallet | Maya | e-Wallet | PHP
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
