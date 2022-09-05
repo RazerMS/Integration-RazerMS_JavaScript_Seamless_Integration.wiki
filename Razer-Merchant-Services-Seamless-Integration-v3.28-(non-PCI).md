@@ -48,6 +48,7 @@ Example 2
 <p align="center">
 <img src="https://user-images.githubusercontent.com/19460508/188353558-ce2a52a8-0ccf-43e0-91c5-011ba5c52505.png" width="1000px"/>
 </p>
+
 Download our [Demo](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) version.
 
 
