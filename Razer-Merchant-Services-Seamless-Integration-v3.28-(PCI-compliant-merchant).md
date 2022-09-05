@@ -22,7 +22,7 @@ Include below javascript library in your web.
 
 <h3>Options</h3>
 
-| Name | Data Type (size) | M/O | Description |
+| Name | Data Type (size) | M/O/C | Description |
 | ------------- |:-------------:|:-------------:|-------------| 
 | mpscardnumber|	n{16} |	*C*	| 16 digit credit/debit/prepaid card number. |
 | mpscvv|	n{3} |	*C* | 3 digit credit/debit/prepaid card CVV (a card verification value, also known as CVV2, is the three-digit code on the back of cards). |
@@ -40,7 +40,7 @@ Appendix A: Data Type Details
 |5. | {y..x} | Length range: y – x
 |6. | {y,x} | Number range: 0-9. 0-9
 
-Appendix B: M/O Details
+Appendix B: M/O/C Details
 --------------------------------
 |No | Code | Description
 |----|------|----
