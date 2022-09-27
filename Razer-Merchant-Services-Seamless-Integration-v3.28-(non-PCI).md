@@ -338,6 +338,7 @@ Appendix C: Channel details (mpschannel)
 | 185.  |  9PAY_DEBITCARD | Debit Card via 9PAY |  ATM Online | VND
 | 186.  |  9PAY_BANKTRANSFER | Bank Transfer via 9PAY |   Online Banking | VND
 | 187.  |  PayMaya-eWallet | Maya | e-Wallet | PHP
+| 188.  |  WeChatPay | WeChat Pay| e-Wallet | CNY
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
