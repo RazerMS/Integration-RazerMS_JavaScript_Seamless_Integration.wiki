@@ -294,7 +294,7 @@ Appendix C: Channel details (mpschannel)
 | 141. |  BBL_IB  				|	Bangkok Bank 							|	Online Banking												|	THB
 | 142. |  BBL_IB_U  				|	Bangkok Bank 							|	Online Banking (Fee on user)											|	THB
 | 143. |  KBANK_PayPlus				|	Kasikornbank 							|	Online Banking (Fee on user)											|	THB
-| 144. |  RazerPay				|	Razer Pay 							|		e-Wallet											|	MYR
+| 144.  |  WeChatPay | WeChat Pay| e-Wallet | CNY
 | 145. |  MB2U_QRPay-Push		        |	Maybank QRPay 							|		e-Wallet											|	MYR
 | 146. |  Alipay-preAuth				|	Alipay Pre-auth 							|		e-Wallet											|	MYR
 | 147. |  GrabPay				|	GrabPay 							|		e-Wallet											|	MYR
@@ -338,7 +338,6 @@ Appendix C: Channel details (mpschannel)
 | 185.  |  9PAY_DEBITCARD | Debit Card via 9PAY |  ATM Online | VND
 | 186.  |  9PAY_BANKTRANSFER | Bank Transfer via 9PAY |   Online Banking | VND
 | 187.  |  PayMaya-eWallet | Maya | e-Wallet | PHP
-| 188.  |  WeChatPay | WeChat Pay| e-Wallet | CNY
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
