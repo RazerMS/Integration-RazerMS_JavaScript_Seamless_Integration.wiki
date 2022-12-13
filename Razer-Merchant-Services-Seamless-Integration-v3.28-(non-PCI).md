@@ -121,7 +121,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page. |
 |mpstokenstatus | n[0/1] | *O* | To tokenized the transaction. |
 |mpstcctype | a{4} | *O* | Available value is SALS = Capture Transaction (Default) |
-|mpsguestcheckout| n[0/1] | *O* | Available value is 0 = Process Transaction with non guest flow (Default), 1 = Process Transaction with guest flow. <br>**Default value will be changed to value 1 but date to be effective is TBD** |
+|mpsguestcheckout| n[0/1] | *O* | Available value as below:<br> 0 = Process Transaction with non guest flow (Default)<br> 1 = Process Transaction with guest flow. <br>**Default value will be changed to value 1 but date to be effective is TBD** |
 |non_3ds| n[0/1] | *O* | Available value is 0 = Process Transaction with 3DS (Default), 1 = Process Transaction with Non 3DS |
 |mpsextra |	a{8..65535} |	*O* | Format: <br/>NumOfMer#merA : amtA &#124; merB : amtB &#124; merC : amtC (without space) E.g:3#samsung:30.10&#124;doorstep:120.00&#124;senQ:15.99 |
 |mpsplitinfo |	ans |	*O* | Used for “Alipay Split Payment”. Values with pipe ( **&#124;** ) as data  delimiter and comma ( **&#44;** ) as recipient separator as the format shown below without ‘**&#60;**’ and ‘**&#62;**’ &#58;&#45; <br/> &#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62;&#44;<br/>&#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62; |
