@@ -103,9 +103,9 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | mpschannel |	an{3..32} |	*M* | Refer to **Appendix C** for more channel code. |
 | mpsamount |	ns{10,2} |	*M* |	The transaction amount in one bill. Integer or up to 2 decimal points numeric value. **Min accepted amount : 1.01** |
 | mpsorderid |	an{1..32} |	*M* |	Bill / Invoice no. provided by merchant. |
-| mpsbill_name |	a{1..128} |	*M* |	Buyer name. |
-| mpsbill_email |	ans{1..128} |	*M* |	Buyer email. |
-| mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number. |
+| mpsbill_name |	a{1..128} |	*M* |	Buyer name. (Please do not pass in dummy data if you want to use the saved cards feature, as this info will be used to identify the ownership of the card’s token. If you need to use dummy data, kindly refer to mpsguestcheckout.) |
+| mpsbill_email |	ans{1..128} |	*M* |	Buyer email. (Please do not pass in dummy data if you want to use the saved cards feature, as this info will be used to identify the ownership of the card’s token. If you need to use dummy data, kindly refer to mpsguestcheckout.) |
+| mpsbill_mobile |	n{1..128} |	*M* |	Buyer mobile contact number. (Please do not pass in dummy data if you want to use the saved cards feature, as this info will be used to identify the ownership of the card’s token. If you need to use dummy data, kindly refer to mpsguestcheckout.) |
 | mpsbill_desc |	an{1..200} |	*M* |	Bill / Description provided by  merchant / buyer. |
 | mpscountry |	a{2} |	*O* |	Buyer country. |
 | mpsbill_add |	an{1..200} |	*C* |	Buyer address, mandatory for Buy Now Pay Later channel. |
@@ -121,7 +121,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpscancelurl | ans{1..200} | *C* | URL to redirect when the payment is time out. Mandatory when timer is enable. All payment request parameter will be return. Merchant is advice to implement requery at this page. |
 |mpstokenstatus | n[0/1] | *O* | To tokenized the transaction. |
 |mpstcctype | a{4} | *O* | Available value is SALS = Capture Transaction (Default) |
-|mpsguestcheckout| n[0/1] | *O* | Available value as below:<br> 0 = Process Transaction with non guest flow (Default)<br> 1 = Process Transaction with guest flow. <br>**Default value will be changed to value 1 but date to be effective is TBD** |
+|mpsguestcheckout| n[0/1] | *O* | Used to indicate that this checkout does not belong to a registered user. Equal to 0 by default and 1 if the merchant does not hold the customer’s bill_name, bill_email or bill_mobile. Saved card payment will disabled if set as 1.<br>|
 |non_3ds| n[0/1] | *O* | Available value is 0 = Process Transaction with 3DS (Default), 1 = Process Transaction with Non 3DS |
 |mpsextra |	a{8..65535} |	*O* | Format: <br/>NumOfMer#merA : amtA &#124; merB : amtB &#124; merC : amtC (without space) E.g:3#samsung:30.10&#124;doorstep:120.00&#124;senQ:15.99 |
 |mpsplitinfo |	ans |	*O* | Used for “Alipay Split Payment”. Values with pipe ( **&#124;** ) as data  delimiter and comma ( **&#44;** ) as recipient separator as the format shown below without ‘**&#60;**’ and ‘**&#62;**’ &#58;&#45; <br/> &#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62;&#44;<br/>&#60;Alipay_userID&#62;&#124;&#60;amount&#62;&#124;&#60;currency&#62;&#124;&#60;description&#62; |
