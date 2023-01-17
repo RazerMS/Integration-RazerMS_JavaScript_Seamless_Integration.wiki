@@ -340,6 +340,59 @@ Appendix C: Channel details (mpschannel)
 | 185.  |  9PAY_DEBITCARD | Debit Card via 9PAY |  ATM Online | VND
 | 186.  |  9PAY_BANKTRANSFER | Bank Transfer via 9PAY |   Online Banking | VND
 | 187.  |  PayMaya-eWallet | Maya | e-Wallet | PHP
+| 188.  |  PayMaya-eWallet | Maya | e-Wallet | PHP
+| 189.  |  DP_AUB | AUB Online/Cash Payment | Over the counter | PHP
+| 190.  |  DP_BAYD | Bayad Center via dpc | Over the counter | PHP
+| 191.  |  DP_BDO | BDO Internet Banking | Internet Banking | PHP
+| 192.  |  DP_BDOA | Banco de Oro ATM | Over the counter | PHP
+| 193.  |  DP_BDOX | Banco de Oro Cash Payment | Over the counter | PHP
+| 194.  |  DP_BDRX | BDO Cash Deposit | Over the counter | PHP
+| 195.  |  DP_BITC | Bitcoin via dpc | eWallet | PHP
+| 196.  |  DP_BNRX | BDO Network Bank (formerly ONB) Cash Dep | Over the counter | PHP
+| 197.  |  DP_BOC | Bank of Commerce Online | Internet Banking | PHP
+| 198.  |  DP_BOL | Bancnet Online via dpc | Internet Banking | PHP
+| 199.  |  DP_BPIA | BPI Online | Internet Banking | PHP
+| 200.  |  DP_BPXB | BPI Cash Payment | Over the counter | PHP
+| 201.  |  DP_CBCB | Chinabank Online Bills Payment | Internet Banking | PHP     
+| 202.  |  DP_CC | Credit Card via dpc | Credit Card | PHP     
+| 203.  |  DP_CEBL | Cebuana Lhuillier Bills Payment | Over the counter | PHP     
+| 204.  |  DP_CUP | CUnionPay via dpc | Internet Banking | PHP     
+| 205.  |  DP_CVM | CVM PAWNSHOP | Over the counter | PHP     
+| 206.  |  DP_DPAY | dpc Prepaid | Over the counter | PHP     
+| 207.  |  DP_ECPY | CVM PAWNSHOP | Over the counter | PHP     
+| 208.  |  DP_CVM | ECPay | Over the counter | PHP    
+| 209.  |  DP_EWXB | EastWest Online/Cash Payment | Over the counter | PHP    
+| 210.  |  DP_GCSH | Globe GCash via dpc | Over the counter | PHP    
+| 211.  |  DP_I2I | i2i Rural Banks | Over the counter | PHP    
+| 212.  |  DP_LBC | LBC via dpc | Over the counter | PHP    
+| 213.  |  DP_LBPA | Landbank ATM Online | Internet Banking  | PHP    
+| 214.  |  DP_LBXB | Landbank Cash Payment | Over the counter | PHP    
+| 214.  |  DP_MAYB | Maybank Online Banking | Internet Banking | PHP    
+| 214.  |  DP_MBTC | Metrobank Online Banking | Internet Banking | PHP    
+| 214.  |  DP_MBXB | Metrobank Cash Payment | Over the counter | PHP    
+| 214.  |  DP_MLH | M Lhuiller | Over the counter | PHP    
+| 214.  |  DP_PLWN | Palawan Pawnshop | Over the counter | PHP    
+| 215.  |  DP_PNBB | PNB Internet Banking Bills Payment | Over the counter | PHP    
+| 216.  |  DP_PNXB | PNB Cash Payment | Over the counter | PHP    
+| 217.  |  DP_POSB | POSIBLE.NET | Over the counter | PHP    
+| 218.  |  DP_PRHB | PERAHUB | Over the counter | PHP    
+| 219.  |  DP_PSB | PSBank Online | Internet Banking | PHP    
+| 220.  |  DP_PYPL | Paypal via dpc | eWallet| PHP    
+| 221.  |  DP_RCBC | RCBC Online Banking | Internet Banking | PHP    
+| 222.  |  DP_RCXB | RCBC Cash Payment / ATM Bills Payment | Over the counter | PHP    
+| 223.  |  DP_RDP | RD Pawnshop | Over the counter | PHP    
+| 224.  |  DP_RDS | Robinsons Dept Store | Over the counter | PHP  
+| 225.  |  DP_RLNT | RuralNet Banks and Coops | Over the counter | PHP    
+| 226.  |  DP_RSB | RobinsonsBank Online Bills Payment | Internet Banking | PHP    
+| 227.  |  DP_RSBB | RobinsonsBank Cash Payment | Internet Banking | PHP    
+| 228.  |  DP_SBCB | Security Bank Cash Payment | Over the counter | PHP    
+| 229.  |  DP_SMR | SM Retail | Over the counter | PHP    
+| 230.  |  DP_UBPB | Unionbank Internet Banking | Internet Banking | PHP    
+| 231.  |  DP_UBXB | Unionbank Cash Payment | Over the counter | PHP    
+| 232.  |  DP_UCPB | UCPB Connect/Mobile | Internet Banking | PHP    
+| 233.  |  DP_UCXB | UCPB ATM/Cash Payment | Over the counter | PHP    
+| 234.  |  DP_USSC | USSC | Over the counter | PHP  
+| 235.  |  DP_711 | 7-11 via dpc | Over the counter | PHP
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
