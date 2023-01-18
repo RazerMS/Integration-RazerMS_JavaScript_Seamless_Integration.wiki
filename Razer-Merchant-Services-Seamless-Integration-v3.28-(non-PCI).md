@@ -13,6 +13,13 @@ update: 2022/07/26
    - Alipay+
    - LinePay
 
+update: 2023-01-17
+
+- Add new payment channel:
+    - Dragonpay sub-channel
+
+
+
 
 Important
 --------------------
