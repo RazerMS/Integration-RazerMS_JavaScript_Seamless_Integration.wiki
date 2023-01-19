@@ -400,6 +400,23 @@ Appendix C: Channel details (mpschannel)
 | 233.  |  DP_UCXB | UCPB ATM/Cash Payment | Over the counter | PHP    
 | 234.  |  DP_USSC | USSC | Over the counter | PHP  
 | 235.  |  DP_711 | 7-11 via dpc | Over the counter | PHP
+| 236.  |  DK_PERMATA_VA | DOKU Permata Virtual Account (VA) | Over the counter | IDR
+| 237.  |  DK_ALFA | DOKU Alfa Virtual Account (VA) | Over the counter | IDR
+| 238.  |  DK_Indomaret | DOKU Indomaret Virtual Account (VA) | Over the counter | IDR
+| 239.  |  DK_Danamon_VA | DOKU Danamon Virtual Account (VA) | Over the counter | IDR
+| 240.  |  DK_Mandiri_VA | DOKU Mandiri Virtual Account (VA) | Over the counter | IDR
+| 241.  |  DK_CIMBNiaga_VA | DOKU CIMB Niaga Virtual Account (VA) | Over the counter | IDR
+| 242.  |  DK_BCA_VA | DOKU BCA Virtual Account (VA) | Over the counter | IDR
+| 243.  |  DK_BRI_VA | DOKU BRI Virtual Account (VA) | Over the counter | IDR
+| 244.  |  DK_BNI_VA | DOKU BNI Virtual Account (VA) | Over the counter | IDR
+| 245.  |  DK_Maybank_VA | DOKU Maybank Virtual Account (VA) | Over the counter | IDR
+| 246.  |  DK_Artajasa_VA | DOKU Artajasa Virtual Account (VA) | Over the counter | IDR
+| 247.  |  DK_PermataNet_IB | DOKU Permata Net IB | Internet Banking | IDR
+| 248.  |  DK_Muamalat_IB | DOKU Muamalat IB | Internet Banking | IDR
+| 249.  |  DK_Danamon_IB | DOKU Danamon IB | Internet Banking | IDR
+| 250.  |  DK_CIMBClicks_IB | DOKU CIMB Clicks IB | Internet Banking | IDR
+| 251.  |  DK_BRI_IB | DOKU BRI IB | Internet Banking | IDR
+| 252.  |  DK_BCA_IB | DOKU BCA IB | Internet Banking | IDR
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
