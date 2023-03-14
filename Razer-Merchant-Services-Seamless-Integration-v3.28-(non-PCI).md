@@ -347,7 +347,7 @@ Appendix C: Channel details (mpschannel)
 | 185.  |  9PAY_DEBITCARD | Debit Card via 9PAY |  ATM Online | VND
 | 186.  |  9PAY_BANKTRANSFER | Bank Transfer via 9PAY |   Online Banking | VND
 | 187.  |  PayMaya-eWallet | Maya | e-Wallet | PHP
-| 188.  |  PayMaya-eWallet | Maya | e-Wallet | PHP
+| 188.  |  - TBA - | | | 
 | 189.  |  DP_AUB | AUB Online/Cash Payment | Over the counter | PHP
 | 190.  |  DP_BAYD | Bayad Center via dpc | Over the counter | PHP
 | 191.  |  DP_BDO | BDO Internet Banking | Internet Banking | PHP
