@@ -136,6 +136,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpsis_DDA| n{1}  | *C* | Indicator for DirectDebit e-Mandate transaction. <br/> Valid values are:- <br/> 0 : Normal transaction (default) <br/> 1 : DirectDebit enrollment transaction (e-Mandate or DDA) <br/> 2 : DirectDebit modification transaction (e-Mandate or DDA) <br/> 3 : DirectDebit termination transaction (e-Mandate or DDA) <br/> Token upon successful enrollment is expected to be available on next working day, usually after 1000HRS via Callback URL.Please send in the maximum authorized amount for future debit instruction during enrollment via TxnAmount|
 |mpsbuyerid_number| an{20}  | *C* | Buyer ID number (i.e. NRIC/Passport number) without special character. Please send together with BuyerIDType. Mandatory for DirectDebit e-Mandate (DDA or the enrollment transaction) |
 |mpsbuyerid_type| n{1}  | *C* |ID identifier type of a buyer (i.e. NRIC/Passport No) or organization. Mandatory for DirectDebit e-Mandate (DDA or the enrollment transaction).<br/> Valid values are:- <br/> 1 : New IC Number <br/> 2 : Old IC Number <br/> 3 : Passport Number <br/> 4 : Business Registration|
+|mpscyrptocurrency| a{10}  | *C* | Cyrpto Currency identifier type. Only for Crypto_tripleA channel use.<br/> Valid values are:- <br/> 1.BINANCE <br/> 2.BTC <br/> 3.ETH <br/> 4.LNBC <br/> 5.USDC <br/> 6.USDC_TRC20 <br/> 7.USDT <br/> 8.USDT_TRC20 |
 
 Appendix A: Data Type Details
 --------------------------------
