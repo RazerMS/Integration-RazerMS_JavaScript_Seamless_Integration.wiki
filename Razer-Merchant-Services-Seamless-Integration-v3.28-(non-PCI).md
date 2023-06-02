@@ -1,7 +1,12 @@
 Seamless Integration
 =======================================
 
-Latest  update: 2022/08/24
+Latest  update: 2023/06/02
+
+- Add new Payment Channel:
+   - BPI
+   - Maya Cards
+   - GrabPay PH
 
 - Add new Payment Channel:
    - Maya e-Wallet
@@ -418,6 +423,9 @@ Appendix C: Channel details (mpschannel)
 | 250.  |  DK_CIMBClicks_IB | DOKU CIMB Clicks IB | Internet Banking | IDR
 | 251.  |  DK_BRI_IB | DOKU BRI IB | Internet Banking | IDR
 | 252.  |  DK_BCA_IB | DOKU BCA IB | Internet Banking | IDR
+| 253.  |  BPI | BPI IB | Internet Banking | PHP
+| 254.  |  creditAG | PayMaya Credit Card/ Debit Card | Credit | PHP
+| 255.  |  PN_GrabPay| GrabPay PH | e-Wallet | PHP
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
