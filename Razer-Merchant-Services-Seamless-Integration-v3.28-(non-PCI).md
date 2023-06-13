@@ -417,15 +417,9 @@ Appendix C: Channel details (mpschannel)
 | 244.  |  DK_BNI_VA | DOKU BNI Virtual Account (VA) | Over the counter | IDR
 | 245.  |  DK_Maybank_VA | DOKU Maybank Virtual Account (VA) | Over the counter | IDR
 | 246.  |  DK_Artajasa_VA | DOKU Artajasa Virtual Account (VA) | Over the counter | IDR
-| 247.  |  DK_PermataNet_IB | DOKU Permata Net IB | Internet Banking | IDR
-| 248.  |  DK_Muamalat_IB | DOKU Muamalat IB | Internet Banking | IDR
-| 249.  |  DK_Danamon_IB | DOKU Danamon IB | Internet Banking | IDR
-| 250.  |  DK_CIMBClicks_IB | DOKU CIMB Clicks IB | Internet Banking | IDR
-| 251.  |  DK_BRI_IB | DOKU BRI IB | Internet Banking | IDR
-| 252.  |  DK_BCA_IB | DOKU BCA IB | Internet Banking | IDR
-| 253.  |  BPI | BPI IB | Internet Banking | PHP
-| 254.  |  creditAG | PayMaya Credit Card/ Debit Card | Credit | PHP
-| 255.  |  PN_GrabPay| GrabPay PH | e-Wallet | PHP
+| 247.  |  BPI | BPI IB | Internet Banking | PHP
+| 248.  |  creditAG | PayMaya Credit Card/ Debit Card | Credit | PHP
+| 249.  |  PN_GrabPay| GrabPay PH | e-Wallet | PHP
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
