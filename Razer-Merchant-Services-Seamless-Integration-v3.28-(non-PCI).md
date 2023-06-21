@@ -123,7 +123,7 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 | mpsbill_add |	an{1..200} |	*C* |	Buyer address, mandatory for Buy Now Pay Later channel. |
 | mpsbill_zip|	n{5} |	*C* |	Buyer postcode, mandatory for Buy Now Pay Later channel. |
 | mpsvcode |	an{32} |	*C* | This is the data integrity protection hash string provided by merchant. |
-| mpscurrency |	a{3} |	*O* | Payment currency, E.g. MYR, SGD, USD & etc. |
+| mpscurrency |	a{3} |	*M* | Payment currency, E.g. MYR, SGD, USD & etc. |
 | mpslangcode |	a{2} |	*O* |	Default language, E.g. 'en' for default | 
 | mpsreturnurl |	ans{1..200} |	*O* |	Used for multiple return URL. All URLs must be registered beforehand with Razer Merchant Services.|
 | mpsnotifyurl |	ans{1..200} |	*O* |	Used for multiple notification URL. All URLs must be registered beforehand with Razer Merchant Services.|
