@@ -343,7 +343,7 @@ Appendix C: Channel details (mpschannel)
 | 175.  |  RPP_DuitNowQR | DuitNow QR |	Online Banking / e-Wallet | MYR
 | 176.  |  AlipayPlus | Alipay+ | e-Wallet | MYR
 | 177.  |  LinePay | LinePay | e-Wallet | THB
-| 178.  |  creditAN| Credit Card/ Debit Card |	Credit | MYR
+| 178.  |  creditAN| Credit Card/ Debit Card |	Credit | MYR, SGD
 | 179.  |  GCash| GCash | e-Wallet | PHP
 | 180.  |  Atome| Atome | Buy Now Pay Later | MYR, SGD, THB, PHP
 | 181.  |  FPX_EMANDATE_ABB | FPX e-Mandate |  DirectDebit e-Mandate  | MYR
