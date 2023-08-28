@@ -30,10 +30,10 @@ Include below javascript library in your web.
 
 Example 1
 ---------
-![alt text](https://raw.githubusercontent.com/MOLPay/Maybank2u-Seamless-Integration/master/pay_via_m2u.png "Example Button")
+![payment-e2Pay_DANA](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/assets/9556484/64f63647-3149-4ad7-8533-f653319fe6f3)
 ```html
 <!-- Button trigger Razer Merchant Services Seamless -->
-<button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="maybank2u" data-mpsamount="1.20" data-mpsorderid="TEST1139669863" data-mpsbill_name="MOLPay Technical" >Pay by Maybank2u</button>
+<button type="button" id="myPay" class="btn btn-primary btn-lg" data-toggle="molpayseamless" data-mpsmerchantid="molpaymerchant" data-mpschannel="e2Pay_DANA" data-mpsamount="100" data-mpsorderid="TEST202308281715" data-mpsbill_name="RMS Technical" >Pay by DANA</button>
 ```
 Example 2
 ---------
