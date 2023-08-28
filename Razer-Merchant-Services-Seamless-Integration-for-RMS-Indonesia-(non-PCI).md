@@ -39,7 +39,7 @@ Example 2
 ---------
 New input UI for card payment is available from `latest` version or version `3.28` and above.  
 
-![image](https://user-images.githubusercontent.com/19460508/179176144-5a2473ef-be85-46a7-b6da-2f64c12bc7f2.png)
+![image](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/assets/9556484/8d07b477-2b1b-45a6-a9dc-1469c455219d)    
 
 Download our [Demo](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) version.
 
