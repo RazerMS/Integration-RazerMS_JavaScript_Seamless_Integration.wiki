@@ -174,10 +174,8 @@ Appendix C: Channel details (mpschannel)
 
 Revision History
 ----------------
-Update 2022/03/29
-- Seamless Integration v3.28(non-PCI)
-
-	- Add new Payment Channel: LinePay
+Update 2023/08/28
+- Added Seamless Integration for RMS Indonesia (non-PCI)
 
 Support
 -------
