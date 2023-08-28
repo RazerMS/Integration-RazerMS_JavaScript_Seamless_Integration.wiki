@@ -71,11 +71,11 @@ Call a Razer Merchant Services seamless with id <code>myPay</code> with a single
 ```javascript
 $( document ).ready(function() {
      var options = { 
-                    mpsmerchantid:"molpaymerchant",
-                    mpschannel:"maybank2u", 
-                    mpsamount:"1.20", 
-                    mpsorderid:"TEST728638391", 
-                    mpsbill_name:"MOLPay Technical", 
+                    mpsmerchantid:"rmsmerchant",
+                    mpschannel:"e2Pay_DANA", 
+                    mpsamount:"100", 
+                    mpsorderid:"TEST202308281657", 
+                    mpsbill_name:"RMS Technical", 
                     ...
                    }; 
                     
