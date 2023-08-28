@@ -41,7 +41,7 @@ New input UI for card payment is available from `latest` version or version `3.2
 
 ![image](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/assets/9556484/8d07b477-2b1b-45a6-a9dc-1469c455219d)    
 
-Download our [Demo](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) version.
+Download our [Demo](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/12453178/seamless-demo-v3.28.demo.zip) version.
 
 Example 3 (Payment Timer Enable)
 --------------------------------
@@ -49,7 +49,7 @@ New input UI for card payment is available from `latest` version or version `3.2
 
 ![image](https://user-images.githubusercontent.com/19460508/179176182-afbcec23-d0fd-419b-9ebc-3d228f54bdd7.png)
 
-Download our [Demo](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/9118847/seamless-demo-v3.28.zip) version.
+Download our [Demo](https://github.com/RazerMS/Integration-RazerMS_JavaScript_Seamless_Integration/files/12453178/seamless-demo-v3.28.demo.zip) version.
 
 Usage
 -----
@@ -58,10 +58,10 @@ The Razer Merchant Services seamless plugin process your button, via data attrib
 
 <h3>Via data attributes</h3>
 
-Activate a Razer Merchant Services seamless without writing JavaScript. Set <code>data-toggle="molpayseamless"</code> on a controller element, like a button, along with a <code>data-mpsamount="1.01"</code> to set value.
+Activate a Razer Merchant Services seamless without writing JavaScript. Set <code>data-toggle="molpayseamless"</code> on a controller element, like a button, along with a <code>data-mpsamount="10000"</code> to set value.
 
 ```html
-<button type="button" data-toggle="molpayseamless">Pay by Maybank2u</button> 
+<button type="button" data-toggle="molpayseamless">Pay by DANA</button> 
 ```
 
 <h3>Via JavaScript</h3>
