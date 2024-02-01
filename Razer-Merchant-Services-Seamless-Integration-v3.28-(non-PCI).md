@@ -142,6 +142,10 @@ Options can be passed via data attributes or JavaScript. For data attributes, ap
 |mpsbuyerid_number| an{20}  | *C* | Buyer ID number (i.e. NRIC/Passport number) without special character. Please send together with BuyerIDType. Mandatory for DirectDebit e-Mandate (DDA or the enrollment transaction) |
 |mpsbuyerid_type| n{1}  | *C* |ID identifier type of a buyer (i.e. NRIC/Passport No) or organization. Mandatory for DirectDebit e-Mandate (DDA or the enrollment transaction).<br/> Valid values are:- <br/> 1 : New IC Number <br/> 2 : Old IC Number <br/> 3 : Passport Number <br/> 4 : Business Registration|
 |mpscyrptocurrency| a{10}  | *C* | Cyrpto Currency identifier type. Only for Crypto_tripleA channel use.<br/> Valid values are:- <br/> 1.BINANCE <br/> 2.BTC <br/> 3.ETH <br/> 4.LNBC <br/> 5.USDC <br/> 6.USDC_TRC20 <br/> 7.USDT <br/> 8.USDT_TRC20 |
+|mpspayment_expiration_time|	a{2} |	*O* |	For non-cash payment only. A timestamp (ISO 8601) that determines when the requestURL (payment link) will expire, in UTC.
+
+Eg. 2023-12-31T23:59:59Z
+ |
 
 Appendix A: Data Type Details
 --------------------------------
