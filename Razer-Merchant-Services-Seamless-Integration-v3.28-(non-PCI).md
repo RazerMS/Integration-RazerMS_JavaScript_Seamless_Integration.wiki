@@ -424,6 +424,7 @@ Appendix C: Channel details (mpschannel)
 | 247.  |  BPI | BPI IB | Internet Banking | PHP
 | 248.  |  creditAG | PayMaya Credit Card/ Debit Card | Credit | PHP
 | 249.  |  PN_GrabPay| GrabPay PH | e-Wallet | PHP
+| 250.  |  PNCO | PayNet CheckOut | Online Banking | MYR
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
