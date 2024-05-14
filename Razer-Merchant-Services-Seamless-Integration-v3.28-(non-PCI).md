@@ -1,7 +1,15 @@
 Seamless Integration
 =======================================
 
-Latest  update: 2023/06/02
+Latest  update: 2024/05/14
+
+- Add new Payment Channel:
+   - UPAY
+   - UPAY_UBO
+   - UPAY_PCHC
+   - UPAY_INSTA
+
+update: 2023/06/02
 
 - Add new Payment Channel:
    - BPI
@@ -18,7 +26,7 @@ update: 2022/07/26
    - Alipay+
    - LinePay
 
-update: 2023-01-17
+update: 2023/01/17
 
 - Add new payment channel:
     - Dragonpay sub-channel
@@ -425,6 +433,10 @@ Appendix C: Channel details (mpschannel)
 | 248.  |  creditAG | PayMaya Credit Card/ Debit Card | Credit | PHP
 | 249.  |  PN_GrabPay| GrabPay PH | e-Wallet | PHP
 | 250.  |  PNCO | PayNet CheckOut | Online Banking | MYR
+| 251.  |  UPAY | UPAY | Internet Banking | PHP
+| 252.  |  UPAY_UBO | UnionBank Online (UPay) | Internet Banking | PHP
+| 253.  |  UPAY_PCHC | PesoNet (UPay) | Internet Banking | PHP
+| 254.  |  UPAY_INSTA | Instapay (UPay) | Internet Banking | PHP
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
