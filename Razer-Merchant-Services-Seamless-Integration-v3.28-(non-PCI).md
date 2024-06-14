@@ -437,6 +437,26 @@ Appendix C: Channel details (mpschannel)
 | 252.  |  UPAY_UBO | UnionBank Online (UPay) | Internet Banking | PHP
 | 253.  |  UPAY_PCHC | PesoNet (UPay) | Internet Banking | PHP
 | 254.  |  UPAY_INSTA | Instapay (UPay) | Internet Banking | PHP
+| 255.  | PNCO_ABB  | PayNet CheckOut - Affin Bank | Online Banking | MYR
+| 256.  | PNCO_ABMB  | PayNet CheckOut - Alliance Bank | Online Banking | MYR
+| 257.  | PNCO_AGROBANK  | PayNet CheckOut - Agrobank | Online Banking | MYR
+| 258.  | PNCO_AMB  | PayNet CheckOut - AmBank | Online Banking | MYR
+| 259.  | PNCO_CIMBCLICKS  | PayNet CheckOut - CIMB Bank | Online Banking | MYR
+| 260.  | PNCO_BIMB  | PayNet CheckOut - Bank Islam | Online Banking | MYR
+| 261.  | PNCO_BKRM  | PayNet CheckOut - Bank Rakyat | Online Banking | MYR
+| 262.  | PNCO_BMMB  | PayNet CheckOut - Bank Muamalat | Online Banking | MYR
+| 263.  | PNCO_BSN  | PayNet CheckOut - Bank Simpanan Nasional | Online Banking | MYR
+| 264.  | PNCO_HLB  | PayNet CheckOut - Hong Leong | Online Banking | MYR
+| 265.  | PNCO_HSBC  | PayNet CheckOut - HSBC Bank | Online Banking | MYR
+| 266.  | PNCO_KFH  | PayNet CheckOut - Kuwait Finance House | Online Banking | MYR
+| 267.  | PNCO_MB2U  | PayNet CheckOut - Maybank | Online Banking | MYR
+| 268.  | PNCO_OCBC  | PayNet CheckOut - OCBC | Online Banking | MYR
+| 269.  | PNCO_PBB  | PayNet CheckOut - Public Bank | Online Banking | MYR
+| 270.  | PNCO_RHB  | PayNet CheckOut - RHB Bank | Online Banking | MYR
+| 271.  | PNCO_SCB  | PayNet CheckOut - Standard Chartered | Online Banking | MYR
+| 272.  | PNCO_UOB  | PayNet CheckOut - United Overseas Bank | Online Banking | MYR
+| 273.  | PNCO_BOCM  | PayNet CheckOut - Bank Of China | Online Banking | MYR
+| 274.  | PNCO_MBSB  | PayNet CheckOut - MBSB Bank | Online Banking | MYR
 
 Appendix D: mpsbill_desc for Taiwan Channels   
 --------------------------------   
